@@ -1,5 +1,7 @@
 # vsa-unity
 
+> **Branch `claude/csharp-unions-unity-2cbfe1`: test bench, not for merge.** It checks C# 14 and C# 15 unions with a patched Editor copy. The stock Editor cannot compile this branch. Start at [docs/csharp-patch/README.md](docs/csharp-patch/README.md).
+
 This repository is the Unity 6000.6 project of the UPM package `com.umpire.unity`: the Umpire framework (VSA pack) for Unity. It is the consumer of raw Umpire: `update-umpire.ps1` vendors the Umpire release archive, and the package is developed and tested here.
 
 ## Two repos

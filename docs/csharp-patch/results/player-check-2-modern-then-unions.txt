@@ -1,0 +1,11 @@
+# player-check.ps1, run 2: CheckModern first, then CheckUnions, 2026-12-03T16:29:39Z
+CHECK build Succeeded backend=IL2CPP stripping=Minimal errors=0
+C:\Dev\vsa-unity\.claude\worktrees\csharp-unions-unity-2cbfe1\player-check.ps1 : The player did not stop in 2 minutes. 
+See C:\Dev\vsa-unity\.claude\worktrees\csharp-unions-unity-2cbfe1\PlayerCheck\player.log.
+ 
+seconds=143
+125:SynchronizationLockException: Object is not locked.
+126-  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00000] in <00000000000000000000000000000000>:0 
+127-  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <00000000000000000000000000000000>:0 
+128-  at System.Linq.Expressions.Interpreter.MethodInfoCallInstruction.Run (System.Linq.Expressions.Interpreter.InterpretedFrame frame) [0x00000] in <00000000000000000000000000000000>:0 
+140:  at Checks.PlayerCheck+<CheckUnions>d__10.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 

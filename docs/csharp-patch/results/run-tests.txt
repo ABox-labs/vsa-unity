@@ -1,0 +1,4 @@
+# run-tests.ps1 (patched .NET 11 Editor), 2026-12-03T16:25:19Z, commit base 71ac97d + working tree
+EditMode: 67 passed, 0 failed, 0 skipped of 67
+PlayMode: 48 passed, 0 failed, 0 skipped of 48
+exit=0 seconds=37

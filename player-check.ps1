@@ -6,8 +6,9 @@
 #   ./player-check.ps1 [-Unity <path of Unity.exe>] [-Stripping Minimal|Low] [-Backend IL2CPP|Mono2x]
 #
 # Exit code 0: the build succeeded, the player wrote "CHECK done ok" and no FAIL line, and the app stopped.
+# This branch: the default Editor is the patched copy that setup-patched-editor.ps1 makes.
 param(
-    [string]$Unity = "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Unity.exe",
+    [string]$Unity = "C:\Dev\unity-editors\6000.6.6f1-dotnet11\Editor\Unity.exe",
     [ValidateSet("Minimal", "Low")]
     [string]$Stripping = "Minimal",
     [ValidateSet("IL2CPP", "Mono2x")]

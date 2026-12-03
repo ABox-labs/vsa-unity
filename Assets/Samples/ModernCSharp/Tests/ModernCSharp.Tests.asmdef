@@ -1,0 +1,22 @@
+{
+  "name": "ModernCSharp.Tests",
+  "rootNamespace": "ModernCSharp.Tests",
+  "references": [
+    "ModernCSharp",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Umpire.dll",
+    "Umpire.Vsa.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

@@ -1,0 +1,5 @@
+# check-missing-case.ps1 (patched .NET 11 Editor), 2026-12-03T16:28:50Z
+Unity exit code: 1
+  Assets\Samples\DiceUnions\DiceUnions.cs(69,54): error CS8509: The switch expression does not handle all possible values of its input type (it is not exhaustive). For example, the pattern 'DiceUnions.Cocked' is not covered.
+Missing-case check: ok (the build stops on the new case)
+exit=0

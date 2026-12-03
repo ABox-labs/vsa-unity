@@ -1,0 +1,30 @@
+# Full script compile times. Each run deletes Library/Bee and Library/ScriptAssemblies (docs/csharp-patch/time-compile.sh).
+# Tundra = script compile time. Wall = batch Editor start, import check, compile and quit.
+# Labels:
+#   base-N         stock Editor, branch at d695ea2 (no C# 14/15 code)
+#   patched-N      copy patched with SDK 10.0.404 (C# 14), same code
+#   net11-N        copy patched with SDK 11.0.100 (C# 15), with the unions sample
+#   stock-final*   stock Editor, with the C# 14/15 samples off (~ folders), commits f74f8b6 and 71ac97d
+#   final-net11-N  .NET 11 copy, final branch: both samples on
+#   The first run after an Editor change is slower (patched-1, net11-1): the new compiler server starts cold.
+
+base-1: Tundra build success (6.91 seconds), 713 items updated
+base-2: Tundra build success (6.77 seconds), 713 items updated
+base-3: Tundra build success (7.02 seconds), 713 items updated
+base-4: Tundra build success (6.84 seconds), 713 items updated
+final-net11-1: Tundra build success (6.66 seconds), 749 items updated
+final-net11-2: Tundra build success (6.46 seconds), 749 items updated
+net11-1: Tundra build success (13.83 seconds), 769 items updated
+net11-2: Tundra build success (7.04 seconds), 729 items updated
+net11-3: Tundra build success (6.43 seconds), 729 items updated
+patched-1: Tundra build success (15.03 seconds), 749 items updated
+patched-2: Tundra build success (8.13 seconds), 709 items updated
+patched-3: Tundra build success (6.97 seconds), 709 items updated
+stock-final: Tundra build success (6.94 seconds), 713 items updated
+stock-final2: Tundra build success (6.40 seconds), 713 items updated
+
+# Final branch (DiceUnions C# 15 + ModernCSharp C# 14 on), .NET 11 copy:
+final-net11-1 exit=0 wall=22.6s errors=0
+*** Tundra build success (6.66 seconds), 749 items updated, 790 evaluated
+final-net11-2 exit=0 wall=22.6s errors=0
+*** Tundra build success (6.46 seconds), 749 items updated, 790 evaluated

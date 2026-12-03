@@ -29,7 +29,7 @@ namespace Checks {
         }
 
         static string TextOf<T>(Task<Result<T>> send, Func<T, string> text) =>
-            send.IsFaulted ? send.Exception.InnerException.ToString()
+            send.IsFaulted ? send.Exception.InnerException.GetType().Name + ": " + send.Exception.InnerException.Message
             : !send.IsCompleted ? "not done"
             : send.Result.IsSuccess ? text(send.Result.Value)
             : send.Result.Error.Message;
@@ -45,7 +45,7 @@ namespace Checks {
             Line("running", Shell.AppIsRunning ? "yes" : "no", "yes");
             CheckArguments();
             var types = Shell.Services.GetRequiredService<AppTypes>();
-            Line("modules", string.Join(",", types.Modules.Select(m => m.Name).OrderBy(n => n)), "CheckProbe,Counter,Dice,Sample,Views");
+            Line("modules", string.Join(",", types.Modules.Select(m => m.Name).OrderBy(n => n)), "CheckProbe,Counter,Dice,DiceUnions,ModernCSharp,Sample,Views");
             var moves = types.Registered()
                 .Where(t => t.IsGenericType && t.GetGenericTypeDefinition().Name.StartsWith("MoveHandler"))
                 .Select(t => t.GetGenericArguments()[0].Name)
@@ -54,6 +54,8 @@ namespace Checks {
             CheckSettings(types);
             yield return SendFromAnotherThread();
             yield return SendStructArguments();
+            yield return CheckUnions();
+            yield return CheckModern();
             foreach (var (name, value, expected) in FactoryCheck.Run()) {
                 Line(name, value, expected);
             }
@@ -116,6 +118,57 @@ namespace Checks {
             yield return WaitAtMostTenSeconds(() => hand.IsCompleted && deck.IsCompleted);
             scope.Dispose();
             Line("struct-argument", TextOf(hand, text => text) + "; " + TextOf(deck, text => text), expected);
+        }
+
+        // C# 15 unions of the DiceUnions sample in the player: a union response through the bus of a second app,
+        // and the three union kinds. This file stays C# 9, so it makes unions with their constructors.
+        IEnumerator CheckUnions() {
+            var sample = new DiceUnions.DiceUnionsSample();
+            Task<Result<DiceUnions.DiceRoll>> good = null;
+            Task<Result<DiceUnions.DiceRoll>> bad = null;
+            try {
+                sample.Start();
+                good = sample.Roll(6);
+                bad = sample.Roll(0);
+            } catch (Exception e) {
+                Line("union-bus", e.GetType().Name + ": " + e.Message, "rolled");
+                yield break;
+            }
+            yield return WaitAtMostTenSeconds(() => good.IsCompleted && bad.IsCompleted);
+            StopExtraApp("union-stop", sample.Stop);
+            Line("union-bus", TextOf(good, r => DiceUnions.Describe.Roll(r).Split(' ')[0]) + "; " + TextOf(bad, DiceUnions.Describe.Roll),
+                "rolled; a die needs 1 side or more, not 0");
+            Line("union-cases", DiceUnions.Describe.Key(new DiceUnions.IdOrName(7)) + "; " + DiceUnions.Describe.Key(new DiceUnions.IdOrName("ana"))
+                + "; " + DiceUnions.Describe.Of(new DiceUnions.Outcome<int>(new DiceUnions.Problem("dice.sides"))),
+                "id 7; name ana; problem dice.sides");
+        }
+
+        // The C# 14 slice of the ModernCSharp sample in the player, through the bus of a second app.
+        IEnumerator CheckModern() {
+            var sample = new ModernCSharp.ModernCSharpSample();
+            Task<Result<ModernCSharp.RollScore>> score = null;
+            try {
+                sample.Start();
+                score = sample.Score(4, 1, 4);
+            } catch (Exception e) {
+                Line("csharp14-bus", e.GetType().Name + ": " + e.Message, "9 same ends");
+                yield break;
+            }
+            yield return WaitAtMostTenSeconds(() => score.IsCompleted);
+            StopExtraApp("csharp14-stop", sample.Stop);
+            Line("csharp14-bus", TextOf(score, s => s.Total + " " + s.Shape), "9 same ends");
+        }
+
+        // The stop of a second extra app throws in IL2CPP, also with the stock Editor and C# 9 code (see
+        // docs/csharp-patch/README.md and the claude/il2cpp-second-app-stop branch). The stop gets its own line, so the
+        // player still quits and the other lines stay readable.
+        void StopExtraApp(string name, Action stop) {
+            try {
+                stop();
+                Line(name, "stopped", "stopped");
+            } catch (Exception e) {
+                Line(name, e.GetType().Name + ": " + e.Message, "stopped");
+            }
         }
 
         void Line(string name, string value, string expected = null) {

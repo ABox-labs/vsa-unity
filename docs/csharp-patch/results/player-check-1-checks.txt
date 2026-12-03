@@ -1,0 +1,14 @@
+CHECK backend=player
+CHECK shell=Basic.BasicShell
+CHECK running=yes
+CHECK argument=42
+CHECK argument-order=process
+CHECK unity-argument=null
+CHECK modules=CheckProbe,Counter,Dice,DiceUnions,ModernCSharp,Sample,Views
+CHECK typeArguments=Deck,Hand
+CHECK setting-asset=asset 5
+CHECK setting-config=config 7
+CHECK request=pong far
+CHECK struct-argument=moved card 7 to Hand; moved card 3 to Deck
+CHECK union-bus=rolled; a die needs 1 side or more, not 0
+CHECK union-cases=id 7; name ana; problem dice.sides

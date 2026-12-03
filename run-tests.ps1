@@ -3,8 +3,9 @@
 #   ./run-tests.ps1 [-Unity <path of Unity.exe>]
 #
 # The results are in TestResults-EditMode.xml and TestResults-PlayMode.xml. Exit code 0: all tests passed.
+# This branch: the default Editor is the patched copy that setup-patched-editor.ps1 makes.
 param(
-    [string]$Unity = "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Unity.exe"
+    [string]$Unity = "C:\Dev\unity-editors\6000.6.6f1-dotnet11\Editor\Unity.exe"
 )
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
