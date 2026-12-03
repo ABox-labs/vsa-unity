@@ -1,0 +1,11 @@
+
+editor     kind        runs tundra_median tundra_min tundra_max wall_median items
+------     ----        ---- ------------- ---------- ---------- ----------- -----
+stock      full           5          6.81       6.65       7.03       24.40   713
+stock      incremental    5          1.19       1.16       1.29       15.70     7
+sdk10-cs14 full           5          6.81       6.50       7.13       19.90   709
+sdk10-cs14 incremental    5          1.13       1.12       1.17       11.20     7
+sdk11-cs15 full           5          6.98       6.54       7.34       22.70   709
+sdk11-cs15 incremental    5          0.81       0.77       0.84       21.10     7
+
+

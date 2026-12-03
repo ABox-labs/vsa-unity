@@ -1,0 +1,657 @@
+2026-12-03T17:38:42.331Z|0xa218|VBCSCompilerPreWarmer: watching VBCSCompiler (PID 61840)
+2026-12-03T17:38:42.331Z|0xa218|VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 58612)
+2026-12-03T17:38:42.331Z|0xa218|VBCSCompiler prewarm took 28.44 ms
+2026-12-03T17:38:42.332Z|0xc6dc|[Licensing::Module] Trying to connect to existing licensing client channel...
+2026-12-03T17:38:42.332Z|0xc6dc|[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mtgco" at "2026-12-03T17:38:42.3321451Z"
+2026-12-03T17:38:42.332Z|0xa218|Built from '6000.6/staging' branch; Version is '6000.6.6f1 (d20c9ac777da) revision 13765786'; Using compiler version '194234433'; Build Type 'Release'
+2026-12-03T17:38:42.332Z|0xa218|OS: 'Windows 11  (10.0.26200) Professional' Language: 'en' Physical Memory: 64696 MB
+2026-12-03T17:38:42.332Z|0xa218|BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+2026-12-03T17:38:42.332Z|0xa218|System  architecture: x64
+2026-12-03T17:38:42.332Z|0xa218|Process architecture: x64
+2026-12-03T17:38:42.332Z|0xa218|Date: 2026-12-03T17:38:42Z
+2026-12-03T17:38:42.373Z|0xc6dc|[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 40484, path: "C:/Program Files/Unity/Hub/Editor/6000.6.6f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+2026-12-03T17:38:42.373Z|0xc6dc|[Licensing::Module] LicensingClient has failed validation; ignoring
+2026-12-03T17:38:42.374Z|0xc6dc|[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              3c0eaffb0e0e485f8bf7bcf6f885fdc3
+  Correlation Id:          1297684366e7d6614a716aadf19b042d
+  External correlation Id: 523310169081462308
+  Machine Id:              Fi938Fw8LsmNAaPnCw4TO1KTetw=
+2026-12-03T17:38:42.374Z|0xc6dc|[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-mtgco" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+2026-12-03T17:38:42.374Z|0xc6dc|[Licensing::IpcConnector] Successfully connected to: "LicenseClient-mtgco-notifications" at "2026-12-03T17:38:42.3747947Z"
+2026-12-03T17:38:42.374Z|0xc6dc|[Licensing::Module] Error: Access token is unavailable; failed to update
+2026-12-03T17:38:42.376Z|0xc6dc|[Licensing::Client] Successfully resolved entitlement details
+2026-12-03T17:38:42.376Z|0xc6dc|[Licensing::Module] License group:
+  Id: 4673087499136-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+2026-12-03T17:38:42.376Z|0xc6dc|[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+2026-12-03T17:38:42.378Z|0xc6dc|[Licensing::Client] Successfully resolved entitlement details
+2026-12-03T17:38:42.378Z|0xc6dc|[Licensing::Module] Licensing Background thread has ended after 0.05s
+2026-12-03T17:38:42.481Z|0xa218|
+COMMAND LINE ARGUMENTS:
+2026-12-03T17:38:42.481Z|0xa218|C:\Dev\unity-editors\6000.6.6f1-csharp-patch\Editor\Unity.exe
+2026-12-03T17:38:42.481Z|0xa218|-batchmode
+2026-12-03T17:38:42.481Z|0xa218|-quit
+2026-12-03T17:38:42.481Z|0xa218|-nographics
+2026-12-03T17:38:42.481Z|0xa218|-timestamps
+2026-12-03T17:38:42.481Z|0xa218|-projectPath
+2026-12-03T17:38:42.481Z|0xa218|C:\Dev\vsa-unity.wt\compile-timing
+2026-12-03T17:38:42.481Z|0xa218|-logFile
+2026-12-03T17:38:42.481Z|0xa218|C:\Dev\vsa-unity.wt\compile-timing\Logs\stamped-sdk10-cs14-incremental-2.log
+2026-12-03T17:38:42.481Z|0xa218|Successfully changed project path to: C:\Dev\vsa-unity.wt\compile-timing
+2026-12-03T17:38:42.482Z|0xa218|C:/Dev/vsa-unity.wt/compile-timing
+2026-12-03T17:38:42.483Z|0xa218|[UnityMemory] Configuration Parameters - Can be set up in boot.config
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-audio-worker=65536"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-cloud-worker=32768"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-gfx=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-remapper-allocator-initial-capacity=32768"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-preload-manager=33554432"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-allocator-temp-initial-block-size-main=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-job-worker=262144"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-background-worker=32768"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-bucket-allocator-granularity=16"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-bucket-allocator-bucket-count=8"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-bucket-allocator-block-size=33554432"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-bucket-allocator-block-count=8"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-main-allocator-block-size=16777216"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-thread-allocator-block-size=16777216"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-main-allocator-mimalloc-enabled=1"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-gfx-main-allocator-block-size=16777216"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-gfx-thread-allocator-block-size=16777216"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-cache-allocator-block-size=4194304"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-typetree-allocator-block-size=2097152"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-profiler-bucket-allocator-granularity=16"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-profiler-bucket-allocator-block-count=8"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-profiler-allocator-block-size=16777216"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-profiler-editor-allocator-block-size=1048576"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-temp-allocator-size-main=16777216"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-job-temp-allocator-block-size=2097152"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-job-temp-allocator-block-size-background=1048576"
+2026-12-03T17:38:42.483Z|0xa218|    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+2026-12-03T17:38:42.483Z|0xa218|Logging is directed to a specific file, skipping project log.
+2026-12-03T17:38:42.489Z|0xa218|Player connection [41496]  Target information:
+
+2026-12-03T17:38:42.489Z|0xa218|Player connection [41496]  * "[IP] 172.21.144.1 [Port] 55504 [Flags] 2 [Guid] 3973772268 [EditorId] 3973772268 [Version] 1048832 [Id] WindowsEditor(7,Matheus) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+2026-12-03T17:38:42.489Z|0xa218|Player connection [41496]  * "[IP] 192.168.15.2 [Port] 55504 [Flags] 2 [Guid] 3973772268 [EditorId] 3973772268 [Version] 1048832 [Id] WindowsEditor(7,Matheus) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+2026-12-03T17:38:42.491Z|0xa218|Player connection [41496] Host joined multi-casting on [225.0.0.222:54997]...
+2026-12-03T17:38:42.492Z|0xa218|Player connection [41496] Host joined alternative multi-casting on [225.0.0.222:34997]...
+2026-12-03T17:38:42.496Z|0xa218|Input System module state changed to: Initialized.
+2026-12-03T17:38:42.499Z|0xa218|[Physics::Module] Initialized fallback backend.
+2026-12-03T17:38:42.499Z|0xa218|[Physics::Module] Id: 0xdecafbad
+2026-12-03T17:38:42.712Z|0xa218|[Package Manager] Connected to IPC stream "Upm-12792" after 0.2 seconds.
+2026-12-03T17:38:42.713Z|0xa218|[Licensing::Client] Successfully resolved entitlement details
+2026-12-03T17:38:42.714Z|0xa218|Library Redirect Path: Library/
+2026-12-03T17:38:42.744Z|0xa218|Launching Unity Data Store - C:/Dev/unity-editors/6000.6.6f1-csharp-patch/Editor/Data/Tools/Unity.DataStore.exe 
+2026-12-03T17:38:42.752Z|0xa218|Unity Data Store artifact dir = Library/DataStore, working dir = C:/Dev/vsa-unity.wt/compile-timingUnity Data Store running and initialised
+2026-12-03T17:38:42.916Z|0xa218|[Physics::Module] Selected backend (deferred post-plugins).
+2026-12-03T17:38:42.916Z|0xa218|[Physics::Module] Name: PhysX
+2026-12-03T17:38:42.916Z|0xa218|[Physics::Module] Id: 0xf2b8ea05
+2026-12-03T17:38:42.916Z|0xa218|[Physics::Module] SDK Version: 4.1.2
+2026-12-03T17:38:42.916Z|0xa218|[Physics::Module] Integration Version: 1.0.0
+2026-12-03T17:38:42.916Z|0xa218|[Physics::Module] Threading Mode: Multi-Threaded
+2026-12-03T17:38:42.916Z|0xa218|Initialize engine version: 6000.6.6f1 (d20c9ac777da)
+2026-12-03T17:38:42.917Z|0xa218|[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+2026-12-03T17:38:42.917Z|0xa218|[Subsystems] Discovering subsystems at path C:/Dev/unity-editors/6000.6.6f1-csharp-patch/Editor/Data/Resources/UnitySubsystems
+2026-12-03T17:38:42.917Z|0xa218|[Subsystems] Discovering subsystems at path C:/Dev/vsa-unity.wt/compile-timing/Assets
+2026-12-03T17:38:42.917Z|0xa218|Forcing GfxDevice: Null
+2026-12-03T17:38:42.917Z|0xa218|GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+2026-12-03T17:38:42.917Z|0xa218|NullGfxDevice:
+2026-12-03T17:38:42.917Z|0xa218|    Version:  NULL 1.0 [1.0]
+2026-12-03T17:38:42.917Z|0xa218|    Renderer: Null Device
+2026-12-03T17:38:42.917Z|0xa218|    Vendor:   Unity Technologies
+2026-12-03T17:38:42.937Z|0xa218|Initialize mono
+2026-12-03T17:38:42.937Z|0xa218|Mono path[0] = 'C:/Dev/unity-editors/6000.6.6f1-csharp-patch/Editor/Data/Managed'
+2026-12-03T17:38:42.937Z|0xa218|Mono path[1] = 'C:/Dev/unity-editors/6000.6.6f1-csharp-patch/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+2026-12-03T17:38:42.937Z|0xa218|Mono path[2] = 'C:/Dev/unity-editors/6000.6.6f1-csharp-patch/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+2026-12-03T17:38:42.937Z|0xa218|Mono config path = 'C:/Dev/unity-editors/6000.6.6f1-csharp-patch/Editor/Data/MonoBleedingEdge/etc'
+2026-12-03T17:38:42.937Z|0xa218|Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56792
+2026-12-03T17:38:42.959Z|0xa218|CodeReloadManager initialized
+2026-12-03T17:38:42.960Z|0xa218|ImportWorker Server TCP listen port: 0
+2026-12-03T17:38:42.960Z|0xa218|AcceleratorClientConnectionCallback - disconnected - :0
+2026-12-03T17:38:42.988Z|0xa218|Begin MonoManager ReloadAssembly
+2026-12-03T17:38:43.141Z|0xa218|Registering precompiled unity dll's ...
+2026-12-03T17:38:43.142Z|0xa218|Register platform support module: C:/Dev/unity-editors/6000.6.6f1-csharp-patch/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+2026-12-03T17:38:43.143Z|0xa218|Registered in 0.001835 seconds.
+2026-12-03T17:38:43.611Z|0xa218|Native extension for WindowsStandalone target not found
+2026-12-03T17:38:43.809Z|0xa218|Package Manager log level set to [2]
+2026-12-03T17:38:43.863Z|0xa218|ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+2026-12-03T17:38:44.002Z|0xa218|Scripting: successfully reloaded assembly
+2026-12-03T17:38:44.017Z|0xa218|- Finished resetting the current domain, in  0.580 seconds
+2026-12-03T17:38:44.018Z|0xa218|Domain Reload Profiling: 1027ms
+	BeginReloadAssembly (120ms)
+		CreateAndSetChildDomain (12ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (254ms)
+		LoadAssemblies (105ms)
+		TypeCache.Refresh (163ms)
+			TypeCache.ScanAssembly (152ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (581ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (107ms)
+			ProcessInitializeOnLoadMethodAttributes (190ms)
+2026-12-03T17:38:44.030Z|0xa218|[Licensing::Client] Successfully resolved entitlement details
+2026-12-03T17:38:44.031Z|0xa218|Application.AssetDatabase Initial Refresh Start
+2026-12-03T17:38:44.032Z|0xa218|[Package Manager] Restoring resolved packages state from cache
+2026-12-03T17:38:44.041Z|0xa218|[Licensing::Client] Successfully resolved entitlement details
+2026-12-03T17:38:44.041Z|0xa218|[Package Manager] Registered 54 packages:
+2026-12-03T17:38:44.041Z|0xa218|  Packages from [https://packages.unity.com]:
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.ide.rider@3.0.38 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.ide.visualstudio@2.0.26 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.pipeline@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.pipeline@178b93997022)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.recorder@5.1.8 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.recorder@f6fc668ad39d)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.bindings.openimageio@1.0.2 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.bindings.openimageio@94e2abc0bc65)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.nuget.newtonsoft-json@3.2.2 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+2026-12-03T17:38:44.041Z|0xa218|  Built-in packages:
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.accessibility@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.accessibility)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.adaptiveperformance)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.ai@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.ai)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.androidjni@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.androidjni)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.animation@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.animation)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.assetbundle@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.assetbundle)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.audio@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.audio)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.cloth@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.cloth)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.director@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.director)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.imageconversion@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.imageconversion)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.imgui@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.imgui)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.jsonserialize@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.jsonserialize)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.particlesystem@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.particlesystem)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.physics@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.physics)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.physics2d@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.physics2d)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.physicscore2d@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.physicscore2d)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.screencapture@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.screencapture)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.terrain@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.terrain)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.terrainphysics@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.terrainphysics)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.tetgen@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.tetgen)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.tilemap@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.tilemap)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.timelinefoundation)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.ui@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.ui)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.uielements@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.uielements)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.umbra@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.umbra)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.unityanalytics@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.unityanalytics)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.unitywebrequest)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.vectorgraphics)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.vehicles@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.vehicles)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.video@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.video)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.wind@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.wind)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.xr@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.xr)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.test-framework@1.8.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.ugui@2.6.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.ugui@0b1771797efc)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.timeline@6.6.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.timeline@4891807c6bd8)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.collections@6.6.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.collections@10fff0607388)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.ext.nunit@2.1.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.subsystems@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.subsystems)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.modules.hierarchycore@1.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.modules.hierarchycore)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.burst@2.0.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.burst@626e66ab421b)
+2026-12-03T17:38:44.041Z|0xa218|    com.unity.test-framework.performance@6.6.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\com.unity.test-framework.performance@54c5bd86aedb)
+2026-12-03T17:38:44.041Z|0xa218|  Embedded packages:
+2026-12-03T17:38:44.041Z|0xa218|    com.umpire.unity@file:C:\Dev\vsa-unity.wt\compile-timing\Packages\com.umpire.unity (location: C:\Dev\vsa-unity.wt\compile-timing\Packages\com.umpire.unity)
+2026-12-03T17:38:44.041Z|0xa218|  Git packages:
+2026-12-03T17:38:44.041Z|0xa218|    jp.hadashikick.vcontainer@https://github.com/hadashiA/VContainer.git?path=VContainer/Assets/VContainer#1.19.0 (location: C:\Dev\vsa-unity.wt\compile-timing\Library\PackageCache\jp.hadashikick.vcontainer@dcf16cda6a65)
+2026-12-03T17:38:44.042Z|0xa218|[Subsystems] No new subsystems found in resolved package list.
+2026-12-03T17:38:44.043Z|0xa218|[Package Manager] Done registering packages in 0.01 seconds
+2026-12-03T17:38:44.249Z|0xa218|[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+2026-12-03T17:38:44.659Z|0xa218|Starting: C:\Dev\unity-editors\6000.6.6f1-csharp-patch\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+2026-12-03T17:38:44.659Z|0xa218|WorkingDir: C:/Dev/vsa-unity.wt/compile-timing
+2026-12-03T17:38:44.873Z|0xa218|DisplayProgressbar: Compiling Scripts
+2026-12-03T17:38:45.182Z|0xf574|ExitCode: 0 Duration: 0s522ms
+2026-12-03T17:38:45.182Z|0xf574|[590/750    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[738/750    0s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/DiceGame.dll (+2 others)
+[741/750    0s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/DiceGame.Views.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/DiceGame.Views.dll, with 149 defines and 295 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[742/750    0s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/DiceGame.Host.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/DiceGame.Host.dll, with 149 defines and 295 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[743/750    0s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/DiceGame.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/DiceGame.dll, with 149 defines and 134 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[744/750    0s] CopyFiles Library/ScriptAssemblies/DiceGame.pdb
+[745/750    0s] CopyFiles Library/ScriptAssemblies/DiceGame.dll
+*** Tundra build success (0.49 seconds), 7 items updated, 750 evaluated
+2026-12-03T17:38:45.245Z|0xa218|AssetDatabase: script compilation time: 0.996157s
+2026-12-03T17:38:45.300Z|0xa218|Begin MonoManager ReloadAssembly
+2026-12-03T17:38:45.372Z|0x11690|Total cache size 191364567
+2026-12-03T17:38:45.377Z|0x11690|Total cache size after purge 191364567, took 00:00:00.1877409
+2026-12-03T17:38:46.430Z|0xa218|Native extension for WindowsStandalone target not found
+2026-12-03T17:38:46.659Z|0xa218|Start HTTP server: port:7800
+2026-12-03T17:38:46.741Z|0xa218|Pipeline: Descriptor written to C:\Dev\vsa-unity.wt\compile-timing\Library\Pipeline\.unity-pipeline-port
+2026-12-03T17:38:46.861Z|0xa218|ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+2026-12-03T17:38:46.923Z|0xa218|Scripting: successfully reloaded assembly
+2026-12-03T17:38:46.962Z|0xa218|- Finished resetting the current domain, in  0.779 seconds
+2026-12-03T17:38:46.963Z|0xa218|Domain Reload Profiling: 1586ms
+	BeginReloadAssembly (221ms)
+		DisableScriptedObjects (22ms)
+		CreateAndSetChildDomain (59ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (491ms)
+		LoadAssemblies (297ms)
+		TypeCache.Refresh (120ms)
+			TypeCache.ScanAssembly (111ms)
+		AnalyzeDomain (29ms)
+			BuildScriptInfoCaches (26ms)
+	FinalizeReload (780ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (98ms)
+			ProcessInitializeOnLoadAttributes (301ms)
+			ProcessInitializeOnLoadMethodAttributes (57ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (25ms)
+2026-12-03T17:38:46.987Z|0x10330|Starting new worker id: 0 with log in C:/Dev/vsa-unity.wt/compile-timing/Logs/AssetImportWorkerHW0.log
+2026-12-03T17:38:47.077Z|0xa218|
+Asset Pipeline Refresh (id=5fabce26a5434e348b05b5e03a05a7c3): Total: 3.047 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1053 ms
+		Asset DB Callback time: managed=67 ms, native=16 ms
+		Scripting: domain reloads=1, domain reload time=864 ms, compile time=999 ms, other=44 ms
+		Project Asset Count: scripts=670, non-scripts=365
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 14.469ms
+	ApplyChangesToAssetFolders: 0.811ms
+	Scan: 49.091ms
+	Collect global state as custom dependencies: 6.096ms
+	OnSourceAssetsModified: 0.495ms
+	CategorizeScriptCompilationAssets: 20.026ms
+	ProcessAssetsWithTransientArtifactChanges: 29.378ms
+	CategorizeAssets: 8.728ms
+	CompileScripts: 999.242ms
+	ImportOutOfDateAssets: 803.129ms (785.183ms without children)
+		UnloadImportedAssets: 0.092ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.159ms
+		ImportSchedulerStart: 17.691ms
+	PostProcessAllAssets: 69.355ms
+		XRBuildSystem.XRAssetImported 0.771ms
+		VCAutoAddAssetPostprocess 0.626ms
+		MonoPostProcessAllAssets: 67.460ms
+			AssetPostprocessor.OnPostprocessAllAssets 30.185ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 13.010ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 3.534ms
+			SyncVS.PostprocessSyncProject 2.805ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.242ms
+			AssetChangedListener.OnPostprocessAllAssets 1.466ms
+			BeaconImportWatcher.OnPostprocessAllAssets 1.228ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.995ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.727ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.648ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.506ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.497ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.269ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.261ms
+			AssetEvents.OnPostprocessAllAssets 0.254ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.211ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.197ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.185ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.166ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.163ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.147ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.132ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.114ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.083ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.081ms
+	PostAssetChangesProfiler: 2.272ms
+	UnloadStreamsBegin: 1.217ms
+	GenerateScriptTypeHashes: 0.917ms
+	GenerateScriptTypeSerializationHashes: 2.302ms
+	Untracked: 1021.697ms
+
+2026-12-03T17:38:47.077Z|0xa218|Application.AssetDatabase Initial Refresh End
+2026-12-03T17:38:47.108Z|0xa218|Scanning for USB devices : 4.513ms
+2026-12-03T17:38:47.108Z|0xa218|Initializing Unity extensions:
+2026-12-03T17:38:47.501Z|0xa218|[MODES] ModeService[none].Initialize
+2026-12-03T17:38:47.502Z|0xa218|[MODES] ModeService[none].LoadModes
+2026-12-03T17:38:47.511Z|0xa218|[MODES] Loading mode Default (0) for mode-current-id-vsa-unity
+2026-12-03T17:38:47.579Z|0x10c10|Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+2026-12-03T17:38:47.586Z|0xa218|Unloading 2294 unused Assets / (1.3 MB). Loaded Objects now: 2990.
+Memory consumption went from 287.5 MB to 286.2 MB.
+2026-12-03T17:38:47.586Z|0xa218|Total: 7.132900 ms (FindLiveObjects: 0.241400 ms CreateObjectMapping: 0.046800 ms MarkObjects: 6.039800 ms  DeleteObjects: 0.695700 ms)
+
+2026-12-03T17:38:48.340Z|0xa218|[Umpire] umpire-engine: warning UMP030803: The definition or the block file is old: these files changed: ../Packages/com.umpire.unity/Editor/Plugins/Umpire.Vsa.Definition.dll. Each finding is a warning. Write the files again.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:48.340Z|0xa218|[Umpire] umpire-engine: warning UMP030805: The check is not complete: some data is old or missing, so a finding can be wrong or missing. Build all projects, and run the check again.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:48.340Z|0xa218|[Umpire] C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\Basic\BasicShell.cs(11,25): warning UMP020202: BasicShell is in a folder that the definition does not have. Move it to a part, or add the folder in Define.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:48.340Z|0xa218|[Umpire] C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\Basic\Tests\BasicSampleTests.cs(9,25): warning UMP020202: BasicSampleTests is in a folder that the definition does not have. Move it to a part, or add the folder in Define.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:48.340Z|0xa218|[Umpire] umpire-engine: 0 errors, 4 warnings, 1355 ms.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:48.480Z|0x10330|Worker ready: AssetImportWorkerHW0 0
+2026-12-03T17:38:49.814Z|0xa218|[Umpire] C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\DiceGame(1,1): warning UMP030308: The Definition folder of the block C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\DiceGame has source files and no project, so the definition is not in its own check-time DLL. Add a project to the folder, for example <Name>.Definition.csproj.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:49.814Z|0xa218|[Umpire] C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\DiceGame\Tests\DiceGameTests.cs(15,25): warning UMP020202: DiceGameTests is in a folder that the definition does not have. Move it to a part, or add the folder in Define.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:49.814Z|0xa218|[Umpire] umpire-engine: 0 errors, 2 warnings, 1435 ms.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:51.122Z|0xa218|[Umpire] umpire-engine: warning UMP030803: The definition or the block file is old: these files changed: ../Packages/com.umpire.unity/Editor/Plugins/Umpire.Vsa.Definition.dll. Each finding is a warning. Write the files again.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:51.123Z|0xa218|[Umpire] umpire-engine: warning UMP030805: The check is not complete: some data is old or missing, so a finding can be wrong or missing. Build all projects, and run the check again.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:51.123Z|0xa218|[Umpire] C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\Raw\RawEntry.cs(6,25): warning UMP020202: RawEntry is in a folder that the definition does not have. Move it to a part, or add the folder in Define.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:51.123Z|0xa218|[Umpire] C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\Raw\RawSample.cs(9,25): warning UMP020202: RawApp is in a folder that the definition does not have. Move it to a part, or add the folder in Define.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:51.123Z|0xa218|[Umpire] C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\Raw\RawSample.cs(14,25): warning UMP020202: RawSample is in a folder that the definition does not have. Move it to a part, or add the folder in Define.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:51.123Z|0xa218|[Umpire] C:\Dev\vsa-unity.wt\compile-timing\Assets\Samples\Raw\Tests\RawSampleTests.cs(9,25): warning UMP020202: RawSampleTests is in a folder that the definition does not have. Move it to a part, or add the folder in Define.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:51.123Z|0xa218|[Umpire] umpire-engine: 0 errors, 6 warnings, 1274 ms.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+Umpire.Unity.Editor.Checks.UmpireBuild:Report (string,string,int) (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:90)
+Umpire.Unity.Editor.Checks.UmpireBuild/<Run>d__5:MoveNext () (at ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs:60)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation/<>c:<.cctor>b__7_0 (object)
+UnityEngine.UnitySynchronizationContext/WorkRequest:Invoke ()
+UnityEngine.UnitySynchronizationContext:Exec ()
+UnityEngine.UnitySynchronizationContext:ExecutePendingTasks (long)
+
+(Filename: ./Packages/com.umpire.unity/Editor/Checks/UmpireBuild.cs Line: 90)
+
+2026-12-03T17:38:51.800Z|0xa218|Batchmode quit successfully invoked - shutting down!
+2026-12-03T17:38:51.874Z|0xa218|Pipeline Server stopped
+2026-12-03T17:38:52.103Z|0xa218|[Physics::Module] Cleanup current backend.
+2026-12-03T17:38:52.103Z|0xa218|[Physics::Module] Id: 0xf2b8ea05
+2026-12-03T17:38:52.104Z|0xa218|Input System module state changed to: ShutdownInProgress.
+2026-12-03T17:38:52.104Z|0xa218|Input Polling Thread exited.
+2026-12-03T17:38:52.104Z|0xa218|Input System module state changed to: Shutdown.
+2026-12-03T17:38:52.104Z|0xa218|[Licensing::IpcConnector] LicenseClient-mtgco-notifications channel disconnected successfully.
+2026-12-03T17:38:52.104Z|0xa218|[Licensing::IpcConnector] LicenseClient-mtgco channel disconnected successfully.
+2026-12-03T17:38:52.890Z|0x10330|Lingering sessions upon destruction of worker manager
+2026-12-03T17:38:52.956Z|0xa218|Unity Data Store service was successfully shut down
+2026-12-03T17:38:52.956Z|0xa218|UDS shutting down local client system
+2026-12-03T17:38:53.000Z|0xa218|AcceleratorClientConnectionCallback - disconnected - :0
+2026-12-03T17:38:53.035Z|0xa218|Cleanup mono
+2026-12-03T17:38:53.036Z|0xa218|CodeReloadManager destroyed
+2026-12-03T17:38:53.128Z|0xa218|Exiting batchmode successfully now!
+2026-12-03T17:38:53.130Z|0xa218|[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
