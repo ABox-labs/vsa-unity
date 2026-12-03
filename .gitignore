@@ -25,3 +25,7 @@ TestResults*.xml
 
 # Run folders of the test suite
 /TestRuns/
+
+# [Union] generator of the dice sample
+/Assets/Samples/DiceGame/Generators~/Unions/bin/
+/Assets/Samples/DiceGame/Generators~/Unions/obj/

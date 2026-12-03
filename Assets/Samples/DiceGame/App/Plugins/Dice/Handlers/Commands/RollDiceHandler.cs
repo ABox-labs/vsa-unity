@@ -5,12 +5,16 @@ using Umpire.Messages.Contracts;
 using Umpire.Vsa.Handlers.Commands;
 
 namespace DiceGame.Plugins.Dice.Handlers.Commands {
-    sealed class RollDiceHandler : CommandHandler<RollDice, int> {
+    sealed class RollDiceHandler : CommandHandler<RollDice, DiceRoll> {
         static readonly Random Random = new Random();
 
-        public override Task<Result<int>> HandleAsync(IEnvelope<RollDice> envelope) {
+        public override Task<Result<DiceRoll>> HandleAsync(IEnvelope<RollDice> envelope) {
+            var sides = envelope.Message.Sides;
+            if (sides < 1) {
+                return Task.FromResult<Result<DiceRoll>>(new DiceRoll.Invalid(sides));
+            }
             lock (Random) {
-                return Task.FromResult<Result<int>>(Random.Next(1, envelope.Message.Sides + 1));
+                return Task.FromResult<Result<DiceRoll>>(new DiceRoll.Rolled(Random.Next(1, sides + 1)));
             }
         }
     }

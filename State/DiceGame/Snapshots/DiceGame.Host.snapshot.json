@@ -1,15 +1,15 @@
 {
   "format":4,
-  "madeAt":"2026-12-01T22:29:11.6601001Z",
+  "madeAt":"2026-12-03T15:46:58.4312700Z",
   "project":"DiceGame.Host",
   "references":[
     {
       "name":"DiceGame",
-      "surface":""
+      "surface":"bec42d41e8e82fce2021f9fe34315301e4cf5304ef9995fe856cb29871658521"
     },
     {
       "name":"DiceGame.Views",
-      "surface":""
+      "surface":"21007a50b012e0bea4441ce7e57681a8fdc262dbe1d937b8bb0c4dc07c6c50af"
     },
     {
       "name":"Microsoft.Bcl.AsyncInterfaces",
@@ -1202,6 +1202,10 @@
   ],
   "unplaced":[
     {
+      "name":"DiceGame.Unions.UnionAttribute",
+      "surface":"df768a7d0ccaaf9a93f52f8949eaa84043ea2dc1fed8d6d31eec1aebb794ef42"
+    },
+    {
       "name":"UnitySourceGeneratedAssemblyMonoScriptTypes_v1",
       "surface":"de2664a2ad026bf1f0506e3191c54262a3094c1993819fc0d62ea95ef8011d64"
     },
@@ -1212,16 +1216,17 @@
   ],
   "files":[
     {
-      "path":"DiceShell.cs",
+      "path":"App/Host/DiceShell.cs",
       "hash":"ca473733af464973af9554c22d9c2f6fee363275cc47c111569e5c6687a85351",
-      "modified":639317504062017767,
+      "modified":639319091407661441,
       "types":[
         {"name":"DiceGame.App.DiceShell, DiceGame.Host","location":{"namespace":"DiceGame.App","line":11,"column":25},"content":{"kind":"Class","access":"Public","isSealed":true,"allInterfaces":[{"text":"Umpire.Kernels.IAppEntry`1<Umpire.Vsa.Composition.VsaKernel>","types":["Umpire.Kernels.IAppEntry`1, Umpire","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}],"bases":["DiceGame.App.DiceShell, DiceGame.Host","Umpire.Unity.VsaShell, Umpire.Unity","Umpire.Unity.Shell`1, Umpire.Unity","Umpire.Unity.Shell, Umpire.Unity","UnityEngine.MonoBehaviour, UnityEngine.CoreModule","UnityEngine.Behaviour, UnityEngine.CoreModule","UnityEngine.Component, UnityEngine.CoreModule","UnityEngine.Object, UnityEngine.CoreModule","System.Object, netstandard","Umpire.Kernels.IAppEntry`1, Umpire"],"baseArguments":["Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"],"members":[{"name":"Compose","kind":"Method","access":"Protected","parameters":[{"name":"app","type":{"text":"Umpire.Kernels.AppBuilder`1<Umpire.Unity.Shell`1+ShellApp<Umpire.Vsa.Composition.VsaKernel>>","types":["Umpire.Kernels.AppBuilder`1, Umpire","Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}}],"isOverride":true,"line":12,"type":{"text":"Umpire.Kernels.AppBuilder`1<Umpire.Unity.Shell`1+ShellApp<Umpire.Vsa.Composition.VsaKernel>>","types":["Umpire.Kernels.AppBuilder`1, Umpire","Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}}],"base":{"text":"Umpire.Unity.VsaShell","types":["Umpire.Unity.VsaShell, Umpire.Unity"]}},"references":[{"target":"Umpire.Unity.VsaShell, Umpire.Unity","kind":"Base","line":11,"column":37},{"target":"Umpire.Kernels.AppBuilder`1, Umpire","kind":"Signature","line":12,"column":28,"member":"Compose"},{"target":"Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","kind":"TypeArgument","line":12,"column":39,"member":"Compose"},{"target":"Umpire.Kernels.AppBuilder`1, Umpire","kind":"Call","line":13,"column":17,"member":"Compose","targetMember":"WithModules(Umpire.Kernels.IModuleProvider)"},{"target":"Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa","kind":"TypeArgument","line":13,"column":17,"member":"Compose"},{"target":"Umpire.Kernels.FixedModules, Umpire","kind":"Create","line":13,"column":29,"member":"Compose","targetMember":".ctor(Umpire.Kernels.Module[])"},{"target":"DiceGame.Plugins.Dice.DicePlugin, DiceGame","kind":"Create","line":13,"column":46,"member":"Compose","targetMember":".ctor()"},{"target":"DiceGame.Features.Counter.CounterModule, DiceGame","kind":"Create","line":13,"column":64,"member":"Compose","targetMember":".ctor()"},{"target":"DiceGame.App.Views.DiceViewsModule, DiceGame.Views","kind":"Create","line":13,"column":85,"member":"Compose","targetMember":".ctor()"}]}
       ]
     }
   ],
-  "root":"C:\\Dev\\vsa-unity.wt\\orch-a4728062\\Assets\\Samples\\DiceGame\\App\\Host",
+  "root":"C:\\Dev\\vsa-unity\\.claude\\worktrees\\csharp-unions-unity-2cbfe1\\Assets\\Samples\\DiceGame",
   "block":".",
+  "architecture":"DiceGame.App.DiceArchitecture",
   "externals":[
     {
       "name":"Umpire.Kernels.IAppEntry`1, Umpire",
