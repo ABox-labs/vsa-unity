@@ -1,0 +1,14 @@
+csc.rsp files: 4
+== A-stock-with-cscrsp : Unity exit code 1, 2 distinct error lines
+  error CS1617: Invalid option '14' for /langversion. Use '/langversion:?' to list supported values.
+  error CS1617: Invalid option '15' for /langversion. Use '/langversion:?' to list supported values.
+== B-patched-without-cscrsp : Unity exit code 1, 12 distinct error lines
+  Assets\Samples\DiceUnions\DiceUnions.cs(23,29): error CS1001: Identifier expected
+  Assets\Samples\DiceUnions\DiceUnions.cs(23,38): error CS1001: Identifier expected
+  Assets\Samples\DiceUnions\DiceUnions.cs(23,42): error CS0116: A namespace cannot directly contain members such as fields, methods or statements
+  Assets\Samples\DiceUnions\DiceUnions.cs(23,42): error CS1002: ; expected
+  Assets\Samples\DiceUnions\DiceUnions.cs(23,42): error CS1018: Keyword 'this' or 'base' expected
+  Assets\Samples\DiceUnions\DiceUnions.cs(23,51): error CS1022: Type or namespace definition, or end-of-file expected
+  Assets\Samples\DiceUnions\DiceUnions.cs(26,26): error CS1001: Identifier expected
+  Assets\Samples\DiceUnions\DiceUnions.cs(26,34): error CS1001: Identifier expected
+Needs-both check: ok (each setup alone fails)

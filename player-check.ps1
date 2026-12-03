@@ -3,13 +3,13 @@
 # player log. See Assets/Checks/PlayerCheck/README.md.
 # For a fast linker check, -Backend Mono2x builds a Mono player: the Unity linker also runs for Mono.
 #
-#   ./player-check.ps1 [-Unity <path of Unity.exe>] [-Stripping Minimal|Low] [-Backend IL2CPP|Mono2x]
+#   ./player-check.ps1 [-Unity <path of Unity.exe>] [-Stripping Disabled|Minimal|Low] [-Backend IL2CPP|Mono2x]
 #
 # Exit code 0: the build succeeded, the player wrote "CHECK done ok" and no FAIL line, and the app stopped.
 # This branch: the default Editor is the patched copy that setup-patched-editor.ps1 makes.
 param(
     [string]$Unity = "C:\Dev\unity-editors\6000.6.6f1-dotnet11\Editor\Unity.exe",
-    [ValidateSet("Minimal", "Low")]
+    [ValidateSet("Disabled", "Minimal", "Low")]  # Disabled: Mono only. IL2CPP cannot turn stripping off
     [string]$Stripping = "Minimal",
     [ValidateSet("IL2CPP", "Mono2x")]
     [string]$Backend = "IL2CPP"

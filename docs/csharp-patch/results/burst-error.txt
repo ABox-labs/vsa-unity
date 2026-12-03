@@ -1,0 +1,18 @@
+Mono player build, stripping Disabled, .NET 11 Editor copy, before the ASP.NET Core 8 fix of setup-patched-editor.ps1
+(player-check-5-mono-disabled.txt: "errors=5"). The build log had this error for each Burst compile:
+
+Unexpected error in Burst compilation: System.AggregateException: One or more errors occurred. (Process exited with code -2147450730:
+stderr:
+You must install or update .NET to run this application.
+
+App: C:\Dev\unity-editors\6000.6.6f1-dotnet11\Editor\Data\Tools\Burst\Client\bcl\bcl.dll
+Architecture: x64
+Framework: 'Microsoft.AspNetCore.App', version '8.0.0' (x64)
+.NET location: C:\Dev\unity-editors\6000.6.6f1-dotnet11\Editor\Data\DotNetSdk\
+
+The following frameworks were found:
+  11.0.0 at [C:\Dev\unity-editors\6000.6.6f1-dotnet11\Editor\Data\DotNetSdk\shared\Microsoft.AspNetCore.App]
+
+After the fix (DotNetSdk\shared\Microsoft.AspNetCore.App\8.0.21 copied back from __patch_backup):
+player-check-6-mono-disabled-burst-fixed.txt: "errors=0", and no Burst error in the build log.
+player-check-7-il2cpp-minimal.txt: "errors=0", and no Burst error in the build log.

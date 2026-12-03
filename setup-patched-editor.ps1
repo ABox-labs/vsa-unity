@@ -51,5 +51,15 @@ if (-not (Test-Path (Join-Path $editor "Data\__patch_backup"))) {
     if ($LASTEXITCODE -ne 0) { throw "patch failed ($LASTEXITCODE)" }
 }
 
+# 5. The patch replaces DotNetSdk\shared with the frameworks of the .NET 11 folder, which has no ASP.NET Core 8.
+# The Burst compiler client (Tools\Burst\Client\bcl.dll) needs ASP.NET Core 8: without it, each player build logs
+# "Unexpected error in Burst compilation". Put the ASP.NET Core 8 of the Editor back from the patch backup.
+$aspNet = Join-Path $editor "Data\DotNetSdk\shared\Microsoft.AspNetCore.App"
+if (-not (Get-ChildItem $aspNet -Directory -Filter "8.*" -ErrorAction SilentlyContinue)) {
+    $saved = Get-ChildItem (Join-Path $editor "Data\__patch_backup\DotNetSdk\shared\Microsoft.AspNetCore.App") -Directory -Filter "8.*" |
+        Select-Object -First 1
+    Copy-Item -Recurse $saved.FullName (Join-Path $aspNet $saved.Name)
+}
+
 $roslyn = Get-Item (Join-Path $editor "Data\DotNetSdk\sdk\8.0.318\Roslyn\bincore\Microsoft.CodeAnalysis.CSharp.dll")
 "Patched Editor: $editor\Unity.exe (Roslyn $($roslyn.VersionInfo.ProductVersion))"
