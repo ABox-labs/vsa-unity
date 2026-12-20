@@ -1,6 +1,6 @@
 # Migration to vsa-template 0.2.0-preview.25
 
-Status: **basic pass done**. The basic shell compiles and passes all Unity tests. The IL2CPP player fails one check line, `struct-argument`: a scoped service resolve throws in `Microsoft.Extensions.DependencyInjection` (B6). This is a known failure, tracked in [vsa-template#458](https://github.com/MgCohen/vsa-template/issues/458). The user decided to examine its root cause in a separate session. The Mono player passes all lines.
+Status: **basic pass done**. The basic shell compiles and passes all Unity tests. The IL2CPP player fails one check line, `struct-argument`: a scoped service resolve throws in `Microsoft.Extensions.DependencyInjection` (B6). This is a known failure, tracked in [vsa-template#458](https://github.com/abox-labs/vsa/issues/458). The user decided to examine its root cause in a separate session. The Mono player passes all lines.
 
 | Item | Value |
 |---|---|
@@ -60,14 +60,14 @@ Each part is in a folder with a `~` suffix (Unity does not compile it), or its a
 | `FactoryCheck` of the IL2CPP check | `Assets/Disabled~/SampleApp/` | Factories are off |
 | `SampleHost` | Deleted (B3: no host with modules) | `ScannedModules` finds `Sample` |
 | TestSuite (`VSA.TestSuite`, `VSA.TestSuite.Editor`) and TestSuiteLab | In place, on the preview.26 API. Each asmdef needs the define `VSA_TESTSUITE_ENABLED` | The user keeps the define until the last step of the cleanup review. With the define set, the suite compiles, the Unity tests pass and the 9 lab scripts run. When it is on, apps that use the module scan also get the 8 test suite modules |
-| TestSuite `TestSuiteArchitecture`, `CliCommand` | `Assets/Tools/TestSuite/App/Packs/TestSuite/Definition~/` | Custom definition (B5), [#92](https://github.com/MgCohen/vsa-unity/issues/92) |
+| TestSuite `TestSuiteArchitecture`, `CliCommand` | `Assets/Tools/TestSuite/App/Packs/TestSuite/Definition~/` | Custom definition (B5), [#92](https://github.com/abox-labs/vsa-unity/issues/92) |
 | The Dice scenes in the build settings | Removed from `ProjectSettings/EditorBuildSettings.asset` | DiceGame is off |
 
 Not changed yet: `README.md` and `Packages/com.umpire.unity/README.md` still describe the preview.24 shells and `UnityHost`.
 
 ## Known failure B6: a scoped resolve throws in the IL2CPP player
 
-Tracked in [vsa-template#458](https://github.com/MgCohen/vsa-template/issues/458). The root cause is for a separate session. Until it is fixed, `il2cpp-check.ps1` exits 1 with one `FAIL` line (`struct-argument`).
+Tracked in [vsa-template#458](https://github.com/abox-labs/vsa/issues/458). The root cause is for a separate session. Until it is fixed, `il2cpp-check.ps1` exits 1 with one `FAIL` line (`struct-argument`).
 
 Error (player log, `il2cpp-check.ps1`, stripping Minimal):
 

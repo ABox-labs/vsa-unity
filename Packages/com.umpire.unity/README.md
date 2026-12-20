@@ -10,7 +10,7 @@ The VContainer bridge is off for now. See "Disabled for now".
 Add the package to `Packages/manifest.json`:
 
 ```json
-"com.umpire.unity": "https://github.com/MgCohen/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.29"
+"com.umpire.unity": "https://github.com/abox-labs/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.29"
 ```
 
 Each release has a tag `v<version>`, the version in `package.json`. To use a later release, change the tag in the URL.
@@ -132,7 +132,7 @@ The app does not survive a domain reload during Play Mode. If a script changes w
 
 With "Recompile And Continue Playing", Unity unloads all C# objects and keeps only the serializable fields of components. The app is not serializable, and `Owner` and `Services` are static. After the reload, `AppIsRunning` is false, `Services` and `Owner` are null, and `OnStop` does not run. The Console shows no error.
 
-Enter Play Mode Options with domain reload off are supported: each entry starts a new app with clean static fields. The work to limit the damage of a reload is MgCohen/vsa-unity#74.
+Enter Play Mode Options with domain reload off are supported: each entry starts a new app with clean static fields. The work to limit the damage of a reload is abox-labs/vsa-unity#74.
 
 ## Scene binding
 
@@ -267,13 +267,13 @@ The package supports managed stripping Minimal only. The package has no `link.xm
 | Player of the player check | Stripping | Result |
 |---|---|---|
 | Mono | Minimal | Pass |
-| IL2CPP | Minimal | One known failure: a scoped resolve throws `SynchronizationLockException` in `Microsoft.Extensions.DependencyInjection` (MgCohen/vsa-template#458). The other lines pass |
+| IL2CPP | Minimal | One known failure: a scoped resolve throws `SynchronizationLockException` in `Microsoft.Extensions.DependencyInjection` (abox-labs/vsa#458). The other lines pass |
 
 - `./player-check.ps1 -Backend Mono2x` in the repository is a fast linker check: the Unity linker also runs for Mono.
 
 ## Open questions
 
-The open questions are GitHub issues: https://github.com/MgCohen/vsa-unity/issues. For example, the package id is #26.
+The open questions are GitHub issues: https://github.com/abox-labs/vsa-unity/issues. For example, the package id is #26.
 
 - Unity CI: a Unity license in GitHub Actions needs a license secret. The Unity checks run on a dev computer only.
 - The package keeps the Umpire DLLs in git, because Unity cannot restore NuGet packages. `update-umpire.ps1` copies them from the template release archive (#68).
