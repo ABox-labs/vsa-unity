@@ -7,7 +7,7 @@ This repository is the Unity 6000.6 project of the UPM package `com.umpire.unity
 | Repo | Consumer of | Holds | Shows |
 |---|---|---|---|
 | vsa-unity (this one) | Raw Umpire: the vsa-template release archive | The package, its tests, the samples, the player check, the dev tools | Umpire, the package and the samples work, before each tag |
-| [vsa-consumer-unity](https://github.com/MgCohen/vsa-consumer-unity) | The UPM package only, from the git URL at the tag | One Unity project with only a copy of the dice sample (after #93; until then, a Hello sample) | The package installs from the tag and works. Nothing else in that project can help it pass |
+| [vsa-consumer-unity](https://github.com/abox-labs/vsa-consumer-unity) | The UPM package only, from the git URL at the tag | One Unity project with only a copy of the dice sample (after #93; until then, a Hello sample) | The package installs from the tag and works. Nothing else in that project can help it pass |
 
 The dice sample is the standard sample. It comes back here first (#93). vsa-unity is the source, and each release copies the dice folder to vsa-consumer-unity. The consumer copy must behave the same as the dice sample here. If the behavior is different, the dice sample is no longer a reliable test: stop the release and find the cause.
 
@@ -16,7 +16,7 @@ The dice sample is the standard sample. It comes back here first (#93). vsa-unit
 Add the git URL to `Packages/manifest.json`, with the tag of a release:
 
 ```json
-"com.umpire.unity": "https://github.com/MgCohen/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.29"
+"com.umpire.unity": "https://github.com/abox-labs/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.29"
 ```
 
 Each release has a tag `v<version>`, the version in `package.json`. To use a later release, change the tag in the URL. The package documentation is in [`Packages/com.umpire.unity/README.md`](Packages/com.umpire.unity/README.md).
@@ -69,7 +69,7 @@ Each level adds one layer. If a level fails and the level below passes, the caus
 
 `update-umpire.ps1` downloads `umpire-<version>.zip` from the vsa-template release. It needs no token and no .NET SDK. It checks the SHA-256 value of each file in `manifest.json`.
 
-Until MgCohen/vsa-template#458 is fixed, the IL2CPP player check exits 1 with one `FAIL` line (`struct-argument`). `./player-check.ps1 -Backend Mono2x` passes all lines. The check runs on a dev machine only. It needs the Windows IL2CPP module of Unity 6000.6.6f1.
+Until abox-labs/vsa#458 is fixed, the IL2CPP player check exits 1 with one `FAIL` line (`struct-argument`). `./player-check.ps1 -Backend Mono2x` passes all lines. The check runs on a dev machine only. It needs the Windows IL2CPP module of Unity 6000.6.6f1.
 
 ## Release
 

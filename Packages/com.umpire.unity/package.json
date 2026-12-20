@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/MgCohen/vsa-unity.git"
+    "url": "https://github.com/abox-labs/vsa-unity.git"
   },
   "dependencies": {
     "com.unity.ugui": "2.6.0"

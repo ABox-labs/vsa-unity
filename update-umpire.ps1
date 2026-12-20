@@ -13,7 +13,7 @@ param(
 )
 $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
-$repository = "MgCohen/vsa-template"
+$repository = "abox-labs/vsa"
 $package = Join-Path $PSScriptRoot "Packages/com.umpire.unity"
 $runtime = Join-Path $package "Runtime"
 $plugins = Join-Path $runtime "Plugins"
