@@ -1,0 +1,6 @@
+<!-- Auto generated alongside 'Umpire.Unity.gen.csproj'. Do not edit. -->
+<Project>
+  <ItemGroup Condition="'$(AssemblyName)' == 'Umpire.Unity'">
+    <EditorConfigFiles Include="$(SolutionDir)Packages/com.umpire.unity/Runtime/Umpire.Unity.globalconfig" />
+  </ItemGroup>
+</Project>

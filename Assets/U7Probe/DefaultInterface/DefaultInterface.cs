@@ -1,0 +1,1 @@
+namespace U7Probe.DefaultInterface { public interface IG { string Hi() => "default interface method"; } public class G : IG { } public static class Probe { public static string Run() => ((IG)new G()).Hi(); } }

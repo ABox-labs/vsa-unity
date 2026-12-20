@@ -1,0 +1,54 @@
+<!-- Auto generated from 'C:/Dev/vsa-unity.wt/unity7/Packages/com.umpire.unity/Tests/Runtime/Probe/Umpire.Unity.Tests.Probe.asmdef' -->
+<Project Sdk="Unity.Test.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>true</EnableUnityEngineReferences>
+    <AssemblyName>Umpire.Unity.Tests.Probe</AssemblyName>
+    <RootNamespace>Umpire.Unity.Tests.Probe</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsUnityTestAssembly>true</IsUnityTestAssembly>
+    <IsPlaymodeTest>true</IsPlaymodeTest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="**/*.uxml" />
+    <None Include="**/*.uss" />
+    <None Include="**/*.shader" />
+    <None Include="**/*.compute" />
+    <None Include="**/*.cginc" />
+    <None Include="**/*.hlsl" />
+    <None Include="**/*.glslinc" />
+    <None Include="**/*.template" />
+    <None Include="**/*.raytrace" />
+    <None Include="**/*.urtshader" />
+    <None Include="**/*.asmdef" />
+    <None Include="**/*.txt" />
+    <None Include="**/*.xml" />
+    <None Include="**/*.fnt" />
+    <None Include="**/*.cd" />
+    <None Include="**/*.asmref" />
+    <None Include="**/*.rsp" />
+    <None Include="**/*.java" />
+    <None Include="**/*.cpp" />
+    <None Include="**/*.c" />
+    <None Include="**/*.mm" />
+    <None Include="**/*.m" />
+    <None Include="**/*.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <UpmProjectReference Include="UnityEngine.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEngine.TestRunner.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.TestRunner.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Umpire.dll" />
+    <Reference Include="Umpire.Vsa.dll" />
+    <Reference Include="Umpire.Binding.dll" />
+  </ItemGroup>
+  <!-- This assembly's own analyzer scope file, so its scoped analyzers, ruleset, globalconfig and additional files apply here. Projects that reference this one receive the same file automatically. -->
+  <Import Project="$(MSBuildProjectDirectory)/Umpire.Unity.Tests.Probe.Analyzers.gen.props" Condition="Exists('$(MSBuildProjectDirectory)/Umpire.Unity.Tests.Probe.Analyzers.gen.props')" />
+</Project>

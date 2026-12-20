@@ -1,0 +1,56 @@
+<!-- Auto generated from 'C:/Dev/vsa-unity.wt/unity7/Assets/Samples/Basic/Tests/Basic.Tests.asmdef' -->
+<Project Sdk="Unity.Test.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>true</EnableUnityEngineReferences>
+    <AssemblyName>Basic.Tests</AssemblyName>
+    <RootNamespace>Basic.Tests</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsUnityTestAssembly>true</IsUnityTestAssembly>
+    <IsPlaymodeTest>true</IsPlaymodeTest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="**/*.uxml" />
+    <None Include="**/*.uss" />
+    <None Include="**/*.shader" />
+    <None Include="**/*.compute" />
+    <None Include="**/*.cginc" />
+    <None Include="**/*.hlsl" />
+    <None Include="**/*.glslinc" />
+    <None Include="**/*.template" />
+    <None Include="**/*.raytrace" />
+    <None Include="**/*.urtshader" />
+    <None Include="**/*.asmdef" />
+    <None Include="**/*.txt" />
+    <None Include="**/*.xml" />
+    <None Include="**/*.fnt" />
+    <None Include="**/*.cd" />
+    <None Include="**/*.asmref" />
+    <None Include="**/*.rsp" />
+    <None Include="**/*.java" />
+    <None Include="**/*.cpp" />
+    <None Include="**/*.c" />
+    <None Include="**/*.mm" />
+    <None Include="**/*.m" />
+    <None Include="**/*.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Basic.gen.csproj" />
+    <ProjectReference Include="../../SampleModule/Sample.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <UpmProjectReference Include="Umpire.Unity.gen.csproj" />
+    <UpmProjectReference Include="UnityEngine.TestRunner.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.TestRunner.gen.csproj" />
+    <UpmProjectReference Include="UnityEngine.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.UI.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Umpire.dll" />
+    <Reference Include="Umpire.Vsa.dll" />
+  </ItemGroup>
+</Project>

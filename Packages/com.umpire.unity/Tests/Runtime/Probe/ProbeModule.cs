@@ -91,8 +91,3 @@ namespace Umpire.Unity.Tests.Probe {
     public sealed class FreshController {
     }
 }
-
-namespace System.Runtime.CompilerServices {
-    static class IsExternalInit {
-    }
-}

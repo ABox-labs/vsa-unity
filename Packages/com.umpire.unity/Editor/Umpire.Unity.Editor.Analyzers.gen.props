@@ -1,0 +1,6 @@
+<!-- Auto generated alongside 'Umpire.Unity.Editor.gen.csproj'. Do not edit. -->
+<Project>
+  <ItemGroup Condition="'$(AssemblyName)' == 'Umpire.Unity.Editor'">
+    <EditorConfigFiles Include="$(SolutionDir)Packages/com.umpire.unity/Editor/Umpire.Unity.Editor.globalconfig" />
+  </ItemGroup>
+</Project>

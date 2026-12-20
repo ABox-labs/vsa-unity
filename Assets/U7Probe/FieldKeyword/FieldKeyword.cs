@@ -1,0 +1,1 @@
+namespace U7Probe.FieldKeyword { public class C { public int V { get; set => field = value * 2; } } public static class Probe { public static string Run() { var c = new C { V = 4 }; return "field keyword V=" + c.V; } } }

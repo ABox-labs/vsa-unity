@@ -1,0 +1,43 @@
+<!-- Auto generated from 'C:/Dev/vsa-unity.wt/unity7/Assets/Samples/DiceGame/App/DiceGame.asmdef' -->
+<Project Sdk="Unity.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>false</EnableUnityEngineReferences>
+    <AssemblyName>DiceGame</AssemblyName>
+    <RootNamespace>DiceGame</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="Host/**;**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="**/*.uxml" Exclude="Host/**" />
+    <None Include="**/*.uss" Exclude="Host/**" />
+    <None Include="**/*.shader" Exclude="Host/**" />
+    <None Include="**/*.compute" Exclude="Host/**" />
+    <None Include="**/*.cginc" Exclude="Host/**" />
+    <None Include="**/*.hlsl" Exclude="Host/**" />
+    <None Include="**/*.glslinc" Exclude="Host/**" />
+    <None Include="**/*.template" Exclude="Host/**" />
+    <None Include="**/*.raytrace" Exclude="Host/**" />
+    <None Include="**/*.urtshader" Exclude="Host/**" />
+    <None Include="**/*.asmdef" Exclude="Host/**" />
+    <None Include="**/*.txt" Exclude="Host/**" />
+    <None Include="**/*.xml" Exclude="Host/**" />
+    <None Include="**/*.fnt" Exclude="Host/**" />
+    <None Include="**/*.cd" Exclude="Host/**" />
+    <None Include="**/*.asmref" Exclude="Host/**" />
+    <None Include="**/*.rsp" Exclude="Host/**" />
+    <None Include="**/*.java" Exclude="Host/**" />
+    <None Include="**/*.cpp" Exclude="Host/**" />
+    <None Include="**/*.c" Exclude="Host/**" />
+    <None Include="**/*.mm" Exclude="Host/**" />
+    <None Include="**/*.m" Exclude="Host/**" />
+    <None Include="**/*.h" Exclude="Host/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Umpire.dll" />
+    <Reference Include="Umpire.Vsa.dll" />
+  </ItemGroup>
+</Project>

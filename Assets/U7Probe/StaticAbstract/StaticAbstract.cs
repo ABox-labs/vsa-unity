@@ -1,0 +1,1 @@
+namespace U7Probe.StaticAbstract { public interface IZero<T> where T : IZero<T> { static abstract T Zero { get; } } public struct N : IZero<N> { public int V; public static N Zero => new N { V = 7 }; } public static class Probe { static T Get<T>() where T : IZero<T> => T.Zero; public static string Run() => "static abstract V=" + Get<N>().V; } }

@@ -1,0 +1,1 @@
+using System.Linq; namespace U7Probe.Net9Apis { public static class Probe { public static string Run() => "CountBy/Index " + new[] { 1, 1, 2 }.CountBy(x => x).Count() + "/" + new[] { "a" }.Index().First().Index; } }

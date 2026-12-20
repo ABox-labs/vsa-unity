@@ -1,0 +1,1 @@
+using Microsoft.Extensions.DependencyInjection; namespace U7Probe.MsExtensions { public static class Probe { public static string Run() { var sp = new ServiceCollection().AddSingleton<object>(new object()).BuildServiceProvider(); return "MS.DI via " + typeof(ServiceCollection).Assembly.FullName + " resolved=" + (sp.GetService<object>() != null); } } }

@@ -1,0 +1,1 @@
+using System.Linq; namespace U7Probe.Net10Apis { public static class Probe { public static string Run() => "LeftJoin/Shuffle " + new[] { 1, 2 }.LeftJoin(new[] { 1 }, a => a, b => b, (a, b) => a).Count() + "/" + new[] { 1, 2, 3 }.Shuffle().Count(); } }

@@ -1,0 +1,6 @@
+<!-- Auto generated alongside 'VSA.TestSuite.Editor.gen.csproj'. Do not edit. -->
+<Project>
+  <ItemGroup Condition="'$(AssemblyName)' == 'VSA.TestSuite.Editor'">
+    <EditorConfigFiles Include="$(SolutionDir)Assets/Tools/TestSuite/Editor/VSA.TestSuite.Editor.globalconfig" />
+  </ItemGroup>
+</Project>

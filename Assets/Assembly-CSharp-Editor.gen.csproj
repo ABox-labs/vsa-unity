@@ -1,0 +1,144 @@
+<!-- Auto generated from 'C:\Dev\vsa-unity.wt\unity7\Assets (editor)' -->
+<Project Sdk="Unity.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>true</EnableUnityEngineReferences>
+    <AssemblyName>Assembly-CSharp-Editor</AssemblyName>
+    <RootNamespace></RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <UnityPlatformInclude>Editor</UnityPlatformInclude>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Tools/StatusLab/Editor/**/*.cs" Exclude="Tools/StatusLab/Editor/**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="Tools/StatusLab/Editor/**/*.uxml" />
+    <None Include="Tools/StatusLab/Editor/**/*.uss" />
+    <None Include="Tools/StatusLab/Editor/**/*.shader" />
+    <None Include="Tools/StatusLab/Editor/**/*.compute" />
+    <None Include="Tools/StatusLab/Editor/**/*.cginc" />
+    <None Include="Tools/StatusLab/Editor/**/*.hlsl" />
+    <None Include="Tools/StatusLab/Editor/**/*.glslinc" />
+    <None Include="Tools/StatusLab/Editor/**/*.template" />
+    <None Include="Tools/StatusLab/Editor/**/*.raytrace" />
+    <None Include="Tools/StatusLab/Editor/**/*.urtshader" />
+    <None Include="Tools/StatusLab/Editor/**/*.asmdef" />
+    <None Include="Tools/StatusLab/Editor/**/*.txt" />
+    <None Include="Tools/StatusLab/Editor/**/*.xml" />
+    <None Include="Tools/StatusLab/Editor/**/*.fnt" />
+    <None Include="Tools/StatusLab/Editor/**/*.cd" />
+    <None Include="Tools/StatusLab/Editor/**/*.asmref" />
+    <None Include="Tools/StatusLab/Editor/**/*.rsp" />
+    <None Include="Tools/StatusLab/Editor/**/*.java" />
+    <None Include="Tools/StatusLab/Editor/**/*.cpp" />
+    <None Include="Tools/StatusLab/Editor/**/*.c" />
+    <None Include="Tools/StatusLab/Editor/**/*.mm" />
+    <None Include="Tools/StatusLab/Editor/**/*.m" />
+    <None Include="Tools/StatusLab/Editor/**/*.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Library/PackageCache/com.unity.pipeline@c0af79690db1/Runtime/Unity.Pipeline.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.ugui@75c0d7049952/Editor/TMP/Unity.TextMeshPro.Editor.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.ugui@75c0d7049952/Editor/Analytics/UnityEditor.UI.Analytics.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.ugui@75c0d7049952/Runtime/TMP/Unity.TextMeshPro.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.ide.visualstudio@42af3a235209/Editor/Unity.VisualStudio.Editor.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.collections@866ad6d7a02e/Unity.Collections/Unity.Collections.gen.csproj" />
+    <ProjectReference Include="U7Probe/PlayerProbe/U7Probe.PlayerProbe.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.pipeline@c0af79690db1/Runtime/ScenePreview/Unity.Pipeline.ScenePreview.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.timeline@a7408804b7eb/Editor/Unity.Timeline.Editor.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.recorder@f6fc668ad39d/Editor/Unity.Recorder.Editor.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.ugui@75c0d7049952/Runtime/UGUI/UnityEngine.UI.gen.csproj" />
+    <ProjectReference Include="Tools/TestSuite/VSA.TestSuite.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.timeline@a7408804b7eb/Runtime/Unity.Timeline.gen.csproj" />
+    <ProjectReference Include="../Packages/com.umpire.unity/Runtime/Umpire.Unity.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.pipeline@c0af79690db1/Runtime/IlInterpreter/Unity.Pipeline.IlInterpreter.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.ugui@75c0d7049952/Runtime/InternalBridge/Unity.InternalAPIEngineBridge.004.gen.csproj" />
+    <ProjectReference Include="Tools/StatusChecker/Editor/VSA.StatusChecker.Editor.gen.csproj" />
+    <ProjectReference Include="Samples/Basic/Basic.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.bindings.openimageio@94e2abc0bc65/Editor/Unity.Bindings.OpenImageIO.Editor.gen.csproj" />
+    <ProjectReference Include="Checks/PlayerCheck/PlayerCheck.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.recorder@f6fc668ad39d/Runtime/Base/Unity.Recorder.Base.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Editor/VContainer.Editor.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/jp.hadashikick.vcontainer@dcf16cda6a65/Runtime/VContainer.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.pipeline@c0af79690db1/Runtime/Attributes/Unity.Pipeline.Attributes.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.pipeline@c0af79690db1/Editor/Unity.Pipeline.Editor.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.recorder@f6fc668ad39d/Runtime/Unity.Recorder.gen.csproj" />
+    <ProjectReference Include="../Library/PackageCache/com.unity.ugui@75c0d7049952/Editor/UGUI/UnityEditor.UI.gen.csproj" />
+    <ProjectReference Include="Assembly-CSharp.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <UpmProjectReference Include="UnityEngine.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEngine.TestRunner.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.TestRunner.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Extensions.Caching.Memory.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.Json.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.Binder.dll" />
+    <Reference Include="System.Threading.Tasks.Extensions.dll" />
+    <Reference Include="Wolverine.dll" />
+    <Reference Include="Microsoft.Bcl.TimeProvider.dll" />
+    <Reference Include="Unity.Collections.LowLevel.ILSupport.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.Console.dll" />
+    <Reference Include="Spectre.Console.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.Configuration.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.CSharp.Scripting.dll" />
+    <Reference Include="Wolverine.RuntimeCompilation.dll" />
+    <Reference Include="Microsoft.Extensions.Diagnostics.dll" />
+    <Reference Include="Microsoft.Extensions.Hosting.Abstractions.dll" />
+    <Reference Include="JasperFx.RuntimeCompiler.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.CSharp.dll" />
+    <Reference Include="Umpire.dll" />
+    <Reference Include="NewId.dll" />
+    <Reference Include="Polly.Core.dll" />
+    <Reference Include="Microsoft.Extensions.Options.dll" />
+    <Reference Include="UnityPipeline.Microsoft.CodeAnalysis.CSharp.dll" />
+    <Reference Include="nunit.framework.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.Scripting.dll" />
+    <Reference Include="Microsoft.Extensions.Hosting.dll" />
+    <Reference Include="Cronos.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.UserSecrets.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.CommandLine.dll" />
+    <Reference Include="System.Numerics.Vectors.dll" />
+    <Reference Include="System.Linq.Dynamic.Core.dll" />
+    <Reference Include="JasperFx.dll" />
+    <Reference Include="Microsoft.Extensions.FileProviders.Abstractions.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.dll" />
+    <Reference Include="Microsoft.Extensions.Options.ConfigurationExtensions.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.EventSource.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.EventLog.dll" />
+    <Reference Include="Microsoft.Extensions.Caching.Abstractions.dll" />
+    <Reference Include="Microsoft.Extensions.FileSystemGlobbing.dll" />
+    <Reference Include="UnityPipeline.System.Runtime.CompilerServices.Unsafe.dll" />
+    <Reference Include="Microsoft.Extensions.FileProviders.Physical.dll" />
+    <Reference Include="Microsoft.Extensions.DependencyInjection.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.EnvironmentVariables.dll" />
+    <Reference Include="Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll" />
+    <Reference Include="UnityPipeline.System.Collections.Immutable.dll" />
+    <Reference Include="Spectre.Console.Ansi.dll" />
+    <Reference Include="Microsoft.Extensions.Primitives.dll" />
+    <Reference Include="Newtonsoft.Json.dll" />
+    <Reference Include="Mono.Cecil.dll" />
+    <Reference Include="Microsoft.Extensions.ObjectPool.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.Debug.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.dll" />
+    <Reference Include="Umpire.Vsa.dll" />
+    <Reference Include="FastExpressionCompiler.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions.dll" />
+    <Reference Include="Microsoft.Extensions.Diagnostics.Abstractions.dll" />
+    <Reference Include="Umpire.Binding.dll" />
+    <Reference Include="JasperFx.Events.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.FileExtensions.dll" />
+    <Reference Include="System.Memory.dll" />
+    <Reference Include="UnityPipeline.System.Reflection.Metadata.dll" />
+    <Reference Include="System.Buffers.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.dll" />
+    <Reference Include="UnityPipeline.Microsoft.CodeAnalysis.dll" />
+  </ItemGroup>
+  <!-- This assembly's own analyzer scope file, so its scoped analyzers, ruleset, globalconfig and additional files apply here. Projects that reference this one receive the same file automatically. -->
+  <Import Project="$(MSBuildProjectDirectory)/Assembly-CSharp-Editor.Analyzers.gen.props" Condition="Exists('$(MSBuildProjectDirectory)/Assembly-CSharp-Editor.Analyzers.gen.props')" />
+</Project>

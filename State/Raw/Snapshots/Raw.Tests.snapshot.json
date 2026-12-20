@@ -1,6 +1,6 @@
 {
   "format":4,
-  "madeAt":"2026-12-01T22:29:11.4680486Z",
+  "madeAt":"2026-12-15T17:26:25.9015091Z",
   "project":"Raw.Tests",
   "references":[
     {
@@ -20,7 +20,31 @@
       "surface":""
     },
     {
+      "name":"Microsoft.Extensions.ObjectPool",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.VisualBasic",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.VisualBasic.Core",
+      "surface":""
+    },
+    {
       "name":"Microsoft.Win32.Primitives",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Win32.Registry",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Win32.Registry.AccessControl",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Win32.SystemEvents",
       "surface":""
     },
     {
@@ -41,6 +65,10 @@
     },
     {
       "name":"System.Buffers",
+      "surface":""
+    },
+    {
+      "name":"System.CodeDom",
       "surface":""
     },
     {
@@ -72,7 +100,11 @@
       "surface":""
     },
     {
-      "name":"System.ComponentModel.Composition",
+      "name":"System.ComponentModel.Composition.Registration",
+      "surface":""
+    },
+    {
+      "name":"System.ComponentModel.DataAnnotations",
       "surface":""
     },
     {
@@ -85,6 +117,14 @@
     },
     {
       "name":"System.ComponentModel.TypeConverter",
+      "surface":""
+    },
+    {
+      "name":"System.Configuration",
+      "surface":""
+    },
+    {
+      "name":"System.Configuration.ConfigurationManager",
       "surface":""
     },
     {
@@ -108,6 +148,18 @@
       "surface":""
     },
     {
+      "name":"System.Data.Odbc",
+      "surface":""
+    },
+    {
+      "name":"System.Data.OleDb",
+      "surface":""
+    },
+    {
+      "name":"System.Data.SqlClient",
+      "surface":""
+    },
+    {
       "name":"System.Diagnostics.Contracts",
       "surface":""
     },
@@ -120,7 +172,15 @@
       "surface":""
     },
     {
+      "name":"System.Diagnostics.EventLog",
+      "surface":""
+    },
+    {
       "name":"System.Diagnostics.FileVersionInfo",
+      "surface":""
+    },
+    {
+      "name":"System.Diagnostics.PerformanceCounter",
       "surface":""
     },
     {
@@ -144,7 +204,27 @@
       "surface":""
     },
     {
+      "name":"System.Diagnostics.Tracing",
+      "surface":""
+    },
+    {
+      "name":"System.DirectoryServices",
+      "surface":""
+    },
+    {
+      "name":"System.DirectoryServices.AccountManagement",
+      "surface":""
+    },
+    {
+      "name":"System.DirectoryServices.Protocols",
+      "surface":""
+    },
+    {
       "name":"System.Drawing",
+      "surface":""
+    },
+    {
+      "name":"System.Drawing.Common",
       "surface":""
     },
     {
@@ -153,6 +233,14 @@
     },
     {
       "name":"System.Dynamic.Runtime",
+      "surface":""
+    },
+    {
+      "name":"System.Formats.Asn1",
+      "surface":""
+    },
+    {
+      "name":"System.Formats.Tar",
       "surface":""
     },
     {
@@ -176,6 +264,10 @@
       "surface":""
     },
     {
+      "name":"System.IO.Compression.Brotli",
+      "surface":""
+    },
+    {
       "name":"System.IO.Compression.FileSystem",
       "surface":""
     },
@@ -185,6 +277,10 @@
     },
     {
       "name":"System.IO.FileSystem",
+      "surface":""
+    },
+    {
+      "name":"System.IO.FileSystem.AccessControl",
       "surface":""
     },
     {
@@ -212,7 +308,23 @@
       "surface":""
     },
     {
+      "name":"System.IO.Packaging",
+      "surface":""
+    },
+    {
+      "name":"System.IO.Pipelines",
+      "surface":""
+    },
+    {
       "name":"System.IO.Pipes",
+      "surface":""
+    },
+    {
+      "name":"System.IO.Pipes.AccessControl",
+      "surface":""
+    },
+    {
+      "name":"System.IO.Ports",
       "surface":""
     },
     {
@@ -221,6 +333,10 @@
     },
     {
       "name":"System.Linq",
+      "surface":""
+    },
+    {
+      "name":"System.Linq.AsyncEnumerable",
       "surface":""
     },
     {
@@ -236,7 +352,15 @@
       "surface":""
     },
     {
+      "name":"System.Management",
+      "surface":""
+    },
+    {
       "name":"System.Memory",
+      "surface":""
+    },
+    {
+      "name":"System.Net",
       "surface":""
     },
     {
@@ -244,7 +368,15 @@
       "surface":""
     },
     {
-      "name":"System.Net.Http.Rtc",
+      "name":"System.Net.Http.Json",
+      "surface":""
+    },
+    {
+      "name":"System.Net.HttpListener",
+      "surface":""
+    },
+    {
+      "name":"System.Net.Mail",
       "surface":""
     },
     {
@@ -264,6 +396,10 @@
       "surface":""
     },
     {
+      "name":"System.Net.Quic",
+      "surface":""
+    },
+    {
       "name":"System.Net.Requests",
       "surface":""
     },
@@ -272,11 +408,27 @@
       "surface":""
     },
     {
+      "name":"System.Net.ServerSentEvents",
+      "surface":""
+    },
+    {
+      "name":"System.Net.ServicePoint",
+      "surface":""
+    },
+    {
       "name":"System.Net.Sockets",
       "surface":""
     },
     {
+      "name":"System.Net.WebClient",
+      "surface":""
+    },
+    {
       "name":"System.Net.WebHeaderCollection",
+      "surface":""
+    },
+    {
+      "name":"System.Net.WebProxy",
       "surface":""
     },
     {
@@ -300,7 +452,15 @@
       "surface":""
     },
     {
+      "name":"System.Private.ServiceModel",
+      "surface":""
+    },
+    {
       "name":"System.Reflection",
+      "surface":""
+    },
+    {
+      "name":"System.Reflection.Context",
       "surface":""
     },
     {
@@ -332,6 +492,10 @@
       "surface":""
     },
     {
+      "name":"System.Reflection.TypeExtensions",
+      "surface":""
+    },
+    {
       "name":"System.Resources.Reader",
       "surface":""
     },
@@ -345,6 +509,10 @@
     },
     {
       "name":"System.Runtime",
+      "surface":""
+    },
+    {
+      "name":"System.Runtime.Caching",
       "surface":""
     },
     {
@@ -368,11 +536,19 @@
       "surface":""
     },
     {
+      "name":"System.Runtime.InteropServices.JavaScript",
+      "surface":""
+    },
+    {
       "name":"System.Runtime.InteropServices.RuntimeInformation",
       "surface":""
     },
     {
-      "name":"System.Runtime.InteropServices.WindowsRuntime",
+      "name":"System.Runtime.Intrinsics",
+      "surface":""
+    },
+    {
+      "name":"System.Runtime.Loader",
       "surface":""
     },
     {
@@ -400,11 +576,27 @@
       "surface":""
     },
     {
+      "name":"System.Security",
+      "surface":""
+    },
+    {
+      "name":"System.Security.AccessControl",
+      "surface":""
+    },
+    {
       "name":"System.Security.Claims",
       "surface":""
     },
     {
+      "name":"System.Security.Cryptography",
+      "surface":""
+    },
+    {
       "name":"System.Security.Cryptography.Algorithms",
+      "surface":""
+    },
+    {
+      "name":"System.Security.Cryptography.Cng",
       "surface":""
     },
     {
@@ -416,7 +608,19 @@
       "surface":""
     },
     {
+      "name":"System.Security.Cryptography.OpenSsl",
+      "surface":""
+    },
+    {
+      "name":"System.Security.Cryptography.Pkcs",
+      "surface":""
+    },
+    {
       "name":"System.Security.Cryptography.Primitives",
+      "surface":""
+    },
+    {
+      "name":"System.Security.Cryptography.ProtectedData",
       "surface":""
     },
     {
@@ -424,11 +628,27 @@
       "surface":""
     },
     {
+      "name":"System.Security.Cryptography.Xml",
+      "surface":""
+    },
+    {
+      "name":"System.Security.Permissions",
+      "surface":""
+    },
+    {
       "name":"System.Security.Principal",
       "surface":""
     },
     {
+      "name":"System.Security.Principal.Windows",
+      "surface":""
+    },
+    {
       "name":"System.Security.SecureString",
+      "surface":""
+    },
+    {
+      "name":"System.ServiceModel",
       "surface":""
     },
     {
@@ -452,7 +672,31 @@
       "surface":""
     },
     {
+      "name":"System.ServiceModel.Syndication",
+      "surface":""
+    },
+    {
+      "name":"System.ServiceModel.Web",
+      "surface":""
+    },
+    {
+      "name":"System.ServiceProcess",
+      "surface":""
+    },
+    {
+      "name":"System.ServiceProcess.ServiceController",
+      "surface":""
+    },
+    {
+      "name":"System.Speech",
+      "surface":""
+    },
+    {
       "name":"System.Text.Encoding",
+      "surface":""
+    },
+    {
+      "name":"System.Text.Encoding.CodePages",
       "surface":""
     },
     {
@@ -476,11 +720,23 @@
       "surface":""
     },
     {
+      "name":"System.Threading.AccessControl",
+      "surface":""
+    },
+    {
+      "name":"System.Threading.Channels",
+      "surface":""
+    },
+    {
       "name":"System.Threading.Overlapped",
       "surface":""
     },
     {
       "name":"System.Threading.Tasks",
+      "surface":""
+    },
+    {
+      "name":"System.Threading.Tasks.Dataflow",
       "surface":""
     },
     {
@@ -508,7 +764,27 @@
       "surface":""
     },
     {
+      "name":"System.Transactions.Local",
+      "surface":""
+    },
+    {
       "name":"System.ValueTuple",
+      "surface":""
+    },
+    {
+      "name":"System.Web",
+      "surface":""
+    },
+    {
+      "name":"System.Web.HttpUtility",
+      "surface":""
+    },
+    {
+      "name":"System.Web.Services.Description",
+      "surface":""
+    },
+    {
+      "name":"System.Windows",
       "surface":""
     },
     {
@@ -521,6 +797,10 @@
     },
     {
       "name":"System.Xml.ReaderWriter",
+      "surface":""
+    },
+    {
+      "name":"System.Xml.Serialization",
       "surface":""
     },
     {
@@ -572,6 +852,10 @@
       "surface":""
     },
     {
+      "name":"UnityEditor.AcceleratorClientModule",
+      "surface":""
+    },
+    {
       "name":"UnityEditor.AccessibilityModule",
       "surface":""
     },
@@ -608,7 +892,15 @@
       "surface":""
     },
     {
+      "name":"UnityEditor.CommandStateObserverModule",
+      "surface":""
+    },
+    {
       "name":"UnityEditor.ContentLoadModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEditor.ContentLoadProfilerModule",
       "surface":""
     },
     {
@@ -633,6 +925,10 @@
     },
     {
       "name":"UnityEditor.EmbreeModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEditor.EntitiesModule",
       "surface":""
     },
     {
@@ -672,11 +968,15 @@
       "surface":""
     },
     {
+      "name":"UnityEditor.JobsProfilerModule",
+      "surface":""
+    },
+    {
       "name":"UnityEditor.LightingModule",
       "surface":""
     },
     {
-      "name":"UnityEditor.LinuxStandalone.Extensions",
+      "name":"UnityEditor.LocalizationRuntimeModule",
       "surface":""
     },
     {
@@ -692,6 +992,14 @@
       "surface":""
     },
     {
+      "name":"UnityEditor.NetworkProfilerModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEditor.OpenImageDenoiseModule",
+      "surface":""
+    },
+    {
       "name":"UnityEditor.Physics2DModule",
       "surface":""
     },
@@ -701,6 +1009,10 @@
     },
     {
       "name":"UnityEditor.PhysicsModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEditor.PipelineModule",
       "surface":""
     },
     {
@@ -748,15 +1060,19 @@
       "surface":""
     },
     {
-      "name":"UnityEditor.ShaderFoundryModule",
-      "surface":""
-    },
-    {
       "name":"UnityEditor.ShaderPreprocessorModule",
       "surface":""
     },
     {
+      "name":"UnityEditor.ShaderVariantAnalyserModule",
+      "surface":""
+    },
+    {
       "name":"UnityEditor.SketchUpModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEditor.SmartStringsModule",
       "surface":""
     },
     {
@@ -765,14 +1081,6 @@
     },
     {
       "name":"UnityEditor.SpriteShapeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SubstanceModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SyntaxTreeModule",
       "surface":""
     },
     {
@@ -813,10 +1121,6 @@
     },
     {
       "name":"UnityEditor.UI",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIAutomationModule",
       "surface":""
     },
     {
@@ -876,10 +1180,6 @@
       "surface":""
     },
     {
-      "name":"UnityEngine.ARModule",
-      "surface":""
-    },
-    {
       "name":"UnityEngine.AccessibilityModule",
       "surface":""
     },
@@ -889,6 +1189,10 @@
     },
     {
       "name":"UnityEngine.AndroidJNIModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.AnimationCoreModule",
       "surface":""
     },
     {
@@ -920,6 +1224,10 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.CommandStateObserverModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.ContentLoadModule",
       "surface":""
     },
@@ -937,6 +1245,14 @@
     },
     {
       "name":"UnityEngine.DirectorModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.EntitiesModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.EntitiesPropertiesModule",
       "surface":""
     },
     {
@@ -996,11 +1312,19 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.IntelXeSSModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.JSONSerializeModule",
       "surface":""
     },
     {
       "name":"UnityEngine.LocalizationModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.LocalizationRuntimeModule",
       "surface":""
     },
     {
@@ -1016,11 +1340,19 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.MetalFXModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.MultiplayerModule",
       "surface":""
     },
     {
       "name":"UnityEngine.NVIDIAModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.OpenImageDenoiseModule",
       "surface":""
     },
     {
@@ -1068,7 +1400,15 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.ScriptingReflectionModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.ShaderVariantAnalyticsModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.SmartStringsModule",
       "surface":""
     },
     {
@@ -1081,10 +1421,6 @@
     },
     {
       "name":"UnityEngine.StreamingModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEngine.SubstanceModule",
       "surface":""
     },
     {
@@ -1132,11 +1468,23 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.TypeRegistryModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.U2DRuntimeModule",
       "surface":""
     },
     {
       "name":"UnityEngine.UI",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.UICommonModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.UIElementsControlsModule",
       "surface":""
     },
     {
@@ -1172,6 +1520,10 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.UnityDataModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.UnityWebRequestAssetBundleModule",
       "surface":""
     },
@@ -1189,6 +1541,10 @@
     },
     {
       "name":"UnityEngine.UnityWebRequestWWWModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.UpbUnityAllocModule",
       "surface":""
     },
     {
@@ -1220,6 +1576,10 @@
       "surface":""
     },
     {
+      "name":"WindowsBase",
+      "surface":""
+    },
+    {
       "name":"mscorlib",
       "surface":""
     },
@@ -1235,23 +1595,23 @@
   "unplaced":[
     {
       "name":"UnitySourceGeneratedAssemblyMonoScriptTypes_v1",
-      "surface":"ab099a72a5b1e748d3667a713e8b0dc687a6a6be7cdd33b2480fcc220d8bcf19"
+      "surface":"c212e804bcb60f8c6f481d383e3da050b658d2017192de709dd2ff4b7a6f7b9e"
     },
     {
       "name":"UnitySourceGeneratedAssemblyMonoScriptTypes_v1+MonoScriptData",
-      "surface":"a41ba12afd8595bcc49291fca565bc8cd639865c1a082cd5b92a4eee94f0af1e"
+      "surface":"91b2948881d338843ddfc2516944d7eca90aede8c5bbfbd111b8ece4f9e8b4af"
     }
   ],
   "files":[
     {
       "path":"RawSampleTests.cs",
       "hash":"aa6a0217a77af5139c90566faa56edc6f2721fbfc6af3ecc08f8bc9d62038467",
-      "modified":639316832575232347,
+      "modified":639329469758910402,
       "types":[
-        {"name":"Raw.Tests.RawSampleTests, Raw.Tests","location":{"namespace":"Raw.Tests","line":9,"column":25},"content":{"kind":"Class","access":"Public","isSealed":true,"bases":["Raw.Tests.RawSampleTests, Raw.Tests","System.Object, mscorlib"],"attributes":[{"type":"UnityEngine.TestTools.UnityTestAttribute, UnityEngine.TestRunner","bases":["UnityEngine.TestTools.UnityTestAttribute, UnityEngine.TestRunner","NUnit.Framework.CombiningStrategyAttribute, nunit.framework","NUnit.Framework.NUnitAttribute, nunit.framework","System.Attribute, mscorlib"],"member":"The_raw_app_answers_a_ping_over_LocalHost"}],"members":[{"name":"WaitSeconds","kind":"Field","access":"Private","isStatic":true,"isConst":true,"line":10,"type":{"text":"System.Single","types":["System.Single, mscorlib"]}},{"name":"The_raw_app_answers_a_ping_over_LocalHost","kind":"Method","access":"Public","line":13,"type":{"text":"System.Collections.IEnumerator","types":["System.Collections.IEnumerator, mscorlib"]}}]},"references":[{"target":"UnityEngine.TestTools.UnityTestAttribute, UnityEngine.TestRunner","kind":"Attribute","line":12,"column":10,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"System.Collections.IEnumerator, mscorlib","kind":"Signature","line":13,"column":16,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Raw.RawSample, Raw","kind":"Inferred","line":14,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Raw.RawSample, Raw","kind":"Create","line":14,"column":26,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":".ctor()"},{"target":"Raw.RawSample, Raw","kind":"Call","line":15,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Start()"},{"target":"NUnit.Framework.Assert, nunit.framework","kind":"Type","line":16,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"NUnit.Framework.Assert, nunit.framework","kind":"Call","line":16,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"That(TActual,NUnit.Framework.Constraints.IResolveConstraint)"},{"target":"Umpire.Kernels.AppState, Umpire","kind":"TypeArgument","line":16,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Raw.RawSample, Raw","kind":"Member","line":16,"column":32,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"State"},{"target":"NUnit.Framework.Is, nunit.framework","kind":"Type","line":16,"column":39,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"NUnit.Framework.Is, nunit.framework","kind":"Call","line":16,"column":42,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"EqualTo(object)"},{"target":"Umpire.Kernels.AppState, Umpire","kind":"Type","line":16,"column":50,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Umpire.Kernels.AppState, Umpire","kind":"Member","line":16,"column":59,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Running"},{"target":"System.Threading.Tasks.Task`1, mscorlib","kind":"Inferred","line":18,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Inferred","line":18,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Sample.PongResponse, Sample","kind":"Inferred","line":18,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Raw.RawSample, Raw","kind":"Call","line":18,"column":31,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Ping(string)"},{"target":"System.Single, mscorlib","kind":"Inferred","line":19,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"UnityEngine.Time, UnityEngine.CoreModule","kind":"Type","line":19,"column":23,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"UnityEngine.Time, UnityEngine.CoreModule","kind":"Member","line":19,"column":28,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"realtimeSinceStartup"},{"target":"System.Threading.Tasks.Task, mscorlib","kind":"Member","line":20,"column":26,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"IsCompleted"},{"target":"Raw.RawSample, Raw","kind":"Call","line":23,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Stop()"},{"target":"NUnit.Framework.Assert, nunit.framework","kind":"Call","line":25,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"That(TActual,NUnit.Framework.Constraints.IResolveConstraint,string,object[])"},{"target":"System.Boolean, mscorlib","kind":"TypeArgument","line":25,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"NUnit.Framework.Is, nunit.framework","kind":"Member","line":25,"column":46,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"True"},{"target":"System.String, mscorlib","kind":"TypeArgument","line":26,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"System.Threading.Tasks.Task`1, mscorlib","kind":"Member","line":26,"column":30,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Result"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"TypeArgument","line":26,"column":30,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Sample.PongResponse, Sample","kind":"TypeArgument","line":26,"column":30,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Member","line":26,"column":37,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Value"},{"target":"Sample.PongResponse, Sample","kind":"Member","line":26,"column":43,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Text"},{"target":"Umpire.Kernels.AppState, Umpire","kind":"Member","line":27,"column":59,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Stopped"}]}
+        {"name":"Raw.Tests.RawSampleTests, Raw.Tests","location":{"namespace":"Raw.Tests","line":9,"column":25},"content":{"kind":"Class","access":"Public","isSealed":true,"bases":["Raw.Tests.RawSampleTests, Raw.Tests","System.Object, System.Runtime"],"attributes":[{"type":"UnityEngine.TestTools.UnityTestAttribute, UnityEngine.TestRunner","bases":["UnityEngine.TestTools.UnityTestAttribute, UnityEngine.TestRunner","NUnit.Framework.CombiningStrategyAttribute, nunit.framework","NUnit.Framework.NUnitAttribute, nunit.framework","System.Attribute, System.Runtime"],"member":"The_raw_app_answers_a_ping_over_LocalHost"}],"members":[{"name":"WaitSeconds","kind":"Field","access":"Private","isStatic":true,"isConst":true,"line":10,"type":{"text":"System.Single","types":["System.Single, System.Runtime"]}},{"name":"The_raw_app_answers_a_ping_over_LocalHost","kind":"Method","access":"Public","line":13,"type":{"text":"System.Collections.IEnumerator","types":["System.Collections.IEnumerator, System.Runtime"]}}]},"references":[{"target":"UnityEngine.TestTools.UnityTestAttribute, UnityEngine.TestRunner","kind":"Attribute","line":12,"column":10,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"System.Collections.IEnumerator, System.Runtime","kind":"Signature","line":13,"column":16,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Raw.RawSample, Raw","kind":"Inferred","line":14,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Raw.RawSample, Raw","kind":"Create","line":14,"column":26,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":".ctor()"},{"target":"Raw.RawSample, Raw","kind":"Call","line":15,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Start()"},{"target":"NUnit.Framework.Assert, nunit.framework","kind":"Type","line":16,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"NUnit.Framework.Assert, nunit.framework","kind":"Call","line":16,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"That(TActual,NUnit.Framework.Constraints.IResolveConstraint)"},{"target":"Umpire.Kernels.AppState, Umpire","kind":"TypeArgument","line":16,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Raw.RawSample, Raw","kind":"Member","line":16,"column":32,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"State"},{"target":"NUnit.Framework.Is, nunit.framework","kind":"Type","line":16,"column":39,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"NUnit.Framework.Is, nunit.framework","kind":"Call","line":16,"column":42,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"EqualTo(object)"},{"target":"Umpire.Kernels.AppState, Umpire","kind":"Type","line":16,"column":50,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Umpire.Kernels.AppState, Umpire","kind":"Member","line":16,"column":59,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Running"},{"target":"System.Threading.Tasks.Task`1, System.Runtime","kind":"Inferred","line":18,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Inferred","line":18,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Sample.PongResponse, Sample","kind":"Inferred","line":18,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Raw.RawSample, Raw","kind":"Call","line":18,"column":31,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Ping(string)"},{"target":"System.Single, System.Runtime","kind":"Inferred","line":19,"column":13,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"UnityEngine.Time, UnityEngine.CoreModule","kind":"Type","line":19,"column":23,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"UnityEngine.Time, UnityEngine.CoreModule","kind":"Member","line":19,"column":28,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"realtimeSinceStartup"},{"target":"System.Threading.Tasks.Task, System.Runtime","kind":"Member","line":20,"column":26,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"IsCompleted"},{"target":"Raw.RawSample, Raw","kind":"Call","line":23,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Stop()"},{"target":"NUnit.Framework.Assert, nunit.framework","kind":"Call","line":25,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"That(TActual,NUnit.Framework.Constraints.IResolveConstraint,string,object[])"},{"target":"System.Boolean, System.Runtime","kind":"TypeArgument","line":25,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"NUnit.Framework.Is, nunit.framework","kind":"Member","line":25,"column":46,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"True"},{"target":"System.String, System.Runtime","kind":"TypeArgument","line":26,"column":20,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"System.Threading.Tasks.Task`1, System.Runtime","kind":"Member","line":26,"column":30,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Result"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"TypeArgument","line":26,"column":30,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Sample.PongResponse, Sample","kind":"TypeArgument","line":26,"column":30,"member":"The_raw_app_answers_a_ping_over_LocalHost"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Member","line":26,"column":37,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Value"},{"target":"Sample.PongResponse, Sample","kind":"Member","line":26,"column":43,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Text"},{"target":"Umpire.Kernels.AppState, Umpire","kind":"Member","line":27,"column":59,"member":"The_raw_app_answers_a_ping_over_LocalHost","targetMember":"Stopped"}]}
       ]
     }
   ],
-  "root":"C:\\Dev\\vsa-unity.wt\\orch-a4728062\\Assets\\Samples\\Raw\\Tests",
+  "root":"C:\\Dev\\vsa-unity.wt\\unity7\\Assets\\Samples\\Raw\\Tests",
   "block":"."
 }

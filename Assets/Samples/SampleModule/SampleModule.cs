@@ -14,7 +14,20 @@ namespace Sample {
     public sealed class SampleModule : Module {
     }
 
-    public sealed record PingRequest(string Text) : IRequest<PongResponse>;
+    public interface INamedRequest {
+        static abstract string Group { get; }
+        static abstract string Name { get; }
+        string Describe() => "described " + GetType().Name;
+    }
+
+    public sealed record PingRequest(string Text) : IRequest<PongResponse>, INamedRequest {
+        public static string Group => "probe";
+        public static string Name => "ping-sa";
+    }
+
+    public sealed class PongPrefix {
+        public required string Value { get; init; }
+    }
 
     public sealed record PongResponse(string Text) : IResponse;
 
@@ -27,7 +40,8 @@ namespace Sample {
 
         public override async Task<Result<PongResponse>> HandleAsync(IEnvelope<PingRequest> envelope) {
             await bus.Publish(new Ponged(envelope.Message.Text), envelope.Cancellation);
-            return new PongResponse("pong " + envelope.Message.Text);
+            var prefix = new PongPrefix { Value = "pong" };
+            return new PongResponse(prefix.Value + " " + envelope.Message.Text + " " + ((INamedRequest)envelope.Message).Describe());
         }
     }
 
@@ -48,7 +62,3 @@ namespace Sample {
     }
 }
 
-namespace System.Runtime.CompilerServices {
-    static class IsExternalInit {
-    }
-}

@@ -1,0 +1,56 @@
+<!-- Auto generated from 'C:/Dev/vsa-unity.wt/unity7/Packages/com.umpire.unity/Tests/Runtime/Umpire.Unity.Tests.asmdef' -->
+<Project Sdk="Unity.Test.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>true</EnableUnityEngineReferences>
+    <AssemblyName>Umpire.Unity.Tests</AssemblyName>
+    <RootNamespace>Umpire.Unity.Tests</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsUnityTestAssembly>true</IsUnityTestAssembly>
+    <IsPlaymodeTest>true</IsPlaymodeTest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="Probe/**;Factories/**;**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="**/*.uxml" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.uss" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.shader" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.compute" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.cginc" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.hlsl" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.glslinc" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.template" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.raytrace" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.urtshader" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.asmdef" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.txt" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.xml" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.fnt" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.cd" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.asmref" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.rsp" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.java" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.cpp" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.c" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.mm" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.m" Exclude="Probe/**;Factories/**" />
+    <None Include="**/*.h" Exclude="Probe/**;Factories/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <UpmProjectReference Include="Umpire.Unity.gen.csproj" />
+    <UpmProjectReference Include="Umpire.Unity.Tests.Probe.gen.csproj" />
+    <UpmProjectReference Include="UnityEngine.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEngine.TestRunner.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.TestRunner.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.UI.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Umpire.dll" />
+    <Reference Include="Umpire.Vsa.dll" />
+    <Reference Include="Umpire.Binding.dll" />
+  </ItemGroup>
+  <!-- This assembly's own analyzer scope file, so its scoped analyzers, ruleset, globalconfig and additional files apply here. Projects that reference this one receive the same file automatically. -->
+  <Import Project="$(MSBuildProjectDirectory)/Umpire.Unity.Tests.Analyzers.gen.props" Condition="Exists('$(MSBuildProjectDirectory)/Umpire.Unity.Tests.Analyzers.gen.props')" />
+</Project>

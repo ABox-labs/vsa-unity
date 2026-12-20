@@ -1,0 +1,1 @@
+using System.Collections.Generic; namespace U7Probe.CollectionExpr { public static class Probe { public static string Run() { int[] a = [1, 2, 3]; List<int> l = [.. a, 4]; return "collection expr count=" + l.Count; } } }

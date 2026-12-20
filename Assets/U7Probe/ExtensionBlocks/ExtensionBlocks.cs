@@ -1,0 +1,1 @@
+namespace U7Probe.ExtensionBlocks { public static class E { extension(string s) { public int Twice => s.Length * 2; } } public static class Probe { public static string Run() => "extension block " + "abc".Twice; } }

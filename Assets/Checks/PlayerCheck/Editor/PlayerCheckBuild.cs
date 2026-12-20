@@ -18,7 +18,11 @@ public static class PlayerCheckBuild {
         var useBackend = Enum.Parse<ScriptingImplementation>(Argument("-checkBackend") ?? "IL2CPP");
         var useStripping = Enum.Parse<ManagedStrippingLevel>(Argument("-checkStripping") ?? "Minimal");
         MakeSceneFromBasicSample();
-        var target = NamedBuildTarget.Standalone;
+        var android = Argument("-checkTarget") == "Android";
+        var target = android ? NamedBuildTarget.Android : NamedBuildTarget.Standalone;
+        if (android) {
+            PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
+        }
         var backend = PlayerSettings.GetScriptingBackend(target);
         var stripping = PlayerSettings.GetManagedStrippingLevel(target);
         BuildReport report;
@@ -27,8 +31,8 @@ public static class PlayerCheckBuild {
             PlayerSettings.SetManagedStrippingLevel(target, useStripping);
             report = BuildPipeline.BuildPlayer(new BuildPlayerOptions {
                 scenes = new[] { Scene },
-                locationPathName = Path.Combine(output, "PlayerCheck.exe"),
-                target = BuildTarget.StandaloneWindows64,
+                locationPathName = android ? Path.Combine(output, "PlayerCheck.apk") : Path.Combine(output, "PlayerCheck.exe"),
+                target = android ? BuildTarget.Android : BuildTarget.StandaloneWindows64,
                 options = BuildOptions.None,
             });
         } finally {

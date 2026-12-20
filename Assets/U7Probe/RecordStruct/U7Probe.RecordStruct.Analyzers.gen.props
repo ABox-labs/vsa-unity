@@ -1,0 +1,7 @@
+<!-- Auto generated alongside 'U7Probe.RecordStruct.gen.csproj'. Do not edit. -->
+<Project>
+  <ItemGroup>
+    <Analyzer Include="$(SolutionDir)Assets/U7Probe/RecordStruct/Analyzers/U7Analyzer.dll" />
+    <Analyzer Include="$(SolutionDir)Assets/U7Probe/RecordStruct/Analyzers/U7Analyzer59.dll" />
+  </ItemGroup>
+</Project>

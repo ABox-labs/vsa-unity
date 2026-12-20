@@ -93,7 +93,17 @@ namespace Checks {
             var host = Shell.Owner.Host;
             var ping = Task.Run(() => host.SendAsync(new PingRequest("far")));
             yield return WaitAtMostTenSeconds(() => ping.IsCompleted);
-            Line("request", TextOf(ping, pong => pong.Text), "pong far");
+            Line("request", TextOf(ping, pong => pong.Text), "pong far described PingRequest");
+            Task<IMessageResult> op = null;
+            try {
+                var scope = Shell.Services.CreateScope();
+                op = scope.ServiceProvider.SendAsync(new Operation("probe/ping-sa", new System.Collections.Generic.Dictionary<string, string> { ["Text"] = "op" }));
+            } catch (Exception e) {
+                Line("static-abstract-operation", e.GetType().Name + ": " + e.Message, "pong op described PingRequest");
+                yield break;
+            }
+            yield return WaitAtMostTenSeconds(() => op.IsCompleted);
+            Line("static-abstract-operation", op.IsFaulted ? op.Exception.InnerException.ToString() : !op.IsCompleted ? "not done" : op.Result.IsSuccess ? ((PongResponse)op.Result.Value).Text : op.Result.Error.Code + " " + op.Result.Error.Message, "pong op described PingRequest");
         }
 
         // Handlers closed over struct type arguments, through the bus of a scope.

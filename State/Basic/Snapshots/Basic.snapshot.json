@@ -1,10 +1,90 @@
 {
   "format":4,
-  "madeAt":"2026-12-01T22:29:11.2058503Z",
+  "madeAt":"2026-12-15T17:27:10.4157929Z",
   "project":"Basic",
   "references":[
     {
-      "name":"Microsoft.Bcl.AsyncInterfaces",
+      "name":"Cronos",
+      "surface":""
+    },
+    {
+      "name":"FastExpressionCompiler",
+      "surface":""
+    },
+    {
+      "name":"JasperFx",
+      "surface":""
+    },
+    {
+      "name":"JasperFx.Events",
+      "surface":""
+    },
+    {
+      "name":"JasperFx.RuntimeCompiler",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Bcl.TimeProvider",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.CSharp",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.CodeAnalysis",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.CodeAnalysis.CSharp",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.CodeAnalysis.CSharp.Scripting",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.CodeAnalysis.Scripting",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Caching.Abstractions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Caching.Memory",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Configuration",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Configuration.Abstractions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Configuration.Binder",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Configuration.CommandLine",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Configuration.EnvironmentVariables",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Configuration.FileExtensions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Configuration.Json",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Configuration.UserSecrets",
       "surface":""
     },
     {
@@ -16,7 +96,87 @@
       "surface":""
     },
     {
+      "name":"Microsoft.Extensions.Diagnostics",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Diagnostics.Abstractions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.FileProviders.Abstractions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.FileProviders.Physical",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.FileSystemGlobbing",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Hosting",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Hosting.Abstractions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Logging",
+      "surface":""
+    },
+    {
       "name":"Microsoft.Extensions.Logging.Abstractions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Logging.Configuration",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Logging.Console",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Logging.Debug",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Logging.EventLog",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Logging.EventSource",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.ObjectPool",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Options",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Options.ConfigurationExtensions",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Extensions.Primitives",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.VisualBasic",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.VisualBasic.Core",
       "surface":""
     },
     {
@@ -24,7 +184,11 @@
       "surface":""
     },
     {
-      "name":"Mono.Cecil",
+      "name":"Microsoft.Win32.Registry",
+      "surface":""
+    },
+    {
+      "name":"NewId",
       "surface":""
     },
     {
@@ -32,7 +196,19 @@
       "surface":""
     },
     {
+      "name":"Polly.Core",
+      "surface":""
+    },
+    {
       "name":"Sample",
+      "surface":""
+    },
+    {
+      "name":"Spectre.Console",
+      "surface":""
+    },
+    {
+      "name":"Spectre.Console.Ansi",
       "surface":""
     },
     {
@@ -72,7 +248,11 @@
       "surface":""
     },
     {
-      "name":"System.ComponentModel.Composition",
+      "name":"System.ComponentModel.Annotations",
+      "surface":""
+    },
+    {
+      "name":"System.ComponentModel.DataAnnotations",
       "surface":""
     },
     {
@@ -85,6 +265,14 @@
     },
     {
       "name":"System.ComponentModel.TypeConverter",
+      "surface":""
+    },
+    {
+      "name":"System.Configuration",
+      "surface":""
+    },
+    {
+      "name":"System.Configuration.ConfigurationManager",
       "surface":""
     },
     {
@@ -104,6 +292,10 @@
       "surface":""
     },
     {
+      "name":"System.Data.DataSetExtensions",
+      "surface":""
+    },
+    {
       "name":"System.Diagnostics.Contracts",
       "surface":""
     },
@@ -113,6 +305,10 @@
     },
     {
       "name":"System.Diagnostics.DiagnosticSource",
+      "surface":""
+    },
+    {
+      "name":"System.Diagnostics.EventLog",
       "surface":""
     },
     {
@@ -156,6 +352,14 @@
       "surface":""
     },
     {
+      "name":"System.Formats.Asn1",
+      "surface":""
+    },
+    {
+      "name":"System.Formats.Tar",
+      "surface":""
+    },
+    {
       "name":"System.Globalization",
       "surface":""
     },
@@ -176,6 +380,10 @@
       "surface":""
     },
     {
+      "name":"System.IO.Compression.Brotli",
+      "surface":""
+    },
+    {
       "name":"System.IO.Compression.FileSystem",
       "surface":""
     },
@@ -185,6 +393,10 @@
     },
     {
       "name":"System.IO.FileSystem",
+      "surface":""
+    },
+    {
+      "name":"System.IO.FileSystem.AccessControl",
       "surface":""
     },
     {
@@ -212,7 +424,15 @@
       "surface":""
     },
     {
+      "name":"System.IO.Pipelines",
+      "surface":""
+    },
+    {
       "name":"System.IO.Pipes",
+      "surface":""
+    },
+    {
+      "name":"System.IO.Pipes.AccessControl",
       "surface":""
     },
     {
@@ -221,6 +441,14 @@
     },
     {
       "name":"System.Linq",
+      "surface":""
+    },
+    {
+      "name":"System.Linq.AsyncEnumerable",
+      "surface":""
+    },
+    {
+      "name":"System.Linq.Dynamic.Core",
       "surface":""
     },
     {
@@ -248,6 +476,18 @@
       "surface":""
     },
     {
+      "name":"System.Net.Http.Json",
+      "surface":""
+    },
+    {
+      "name":"System.Net.HttpListener",
+      "surface":""
+    },
+    {
+      "name":"System.Net.Mail",
+      "surface":""
+    },
+    {
       "name":"System.Net.NameResolution",
       "surface":""
     },
@@ -264,6 +504,10 @@
       "surface":""
     },
     {
+      "name":"System.Net.Quic",
+      "surface":""
+    },
+    {
       "name":"System.Net.Requests",
       "surface":""
     },
@@ -272,11 +516,27 @@
       "surface":""
     },
     {
+      "name":"System.Net.ServerSentEvents",
+      "surface":""
+    },
+    {
+      "name":"System.Net.ServicePoint",
+      "surface":""
+    },
+    {
       "name":"System.Net.Sockets",
       "surface":""
     },
     {
+      "name":"System.Net.WebClient",
+      "surface":""
+    },
+    {
       "name":"System.Net.WebHeaderCollection",
+      "surface":""
+    },
+    {
+      "name":"System.Net.WebProxy",
       "surface":""
     },
     {
@@ -332,6 +592,10 @@
       "surface":""
     },
     {
+      "name":"System.Reflection.TypeExtensions",
+      "surface":""
+    },
+    {
       "name":"System.Resources.Reader",
       "surface":""
     },
@@ -368,11 +632,19 @@
       "surface":""
     },
     {
+      "name":"System.Runtime.InteropServices.JavaScript",
+      "surface":""
+    },
+    {
       "name":"System.Runtime.InteropServices.RuntimeInformation",
       "surface":""
     },
     {
-      "name":"System.Runtime.InteropServices.WindowsRuntime",
+      "name":"System.Runtime.Intrinsics",
+      "surface":""
+    },
+    {
+      "name":"System.Runtime.Loader",
       "surface":""
     },
     {
@@ -400,11 +672,27 @@
       "surface":""
     },
     {
+      "name":"System.Security",
+      "surface":""
+    },
+    {
+      "name":"System.Security.AccessControl",
+      "surface":""
+    },
+    {
       "name":"System.Security.Claims",
       "surface":""
     },
     {
+      "name":"System.Security.Cryptography",
+      "surface":""
+    },
+    {
       "name":"System.Security.Cryptography.Algorithms",
+      "surface":""
+    },
+    {
+      "name":"System.Security.Cryptography.Cng",
       "surface":""
     },
     {
@@ -416,7 +704,15 @@
       "surface":""
     },
     {
+      "name":"System.Security.Cryptography.OpenSsl",
+      "surface":""
+    },
+    {
       "name":"System.Security.Cryptography.Primitives",
+      "surface":""
+    },
+    {
+      "name":"System.Security.Cryptography.ProtectedData",
       "surface":""
     },
     {
@@ -428,6 +724,10 @@
       "surface":""
     },
     {
+      "name":"System.Security.Principal.Windows",
+      "surface":""
+    },
+    {
       "name":"System.Security.SecureString",
       "surface":""
     },
@@ -436,7 +736,15 @@
       "surface":""
     },
     {
+      "name":"System.ServiceProcess",
+      "surface":""
+    },
+    {
       "name":"System.Text.Encoding",
+      "surface":""
+    },
+    {
+      "name":"System.Text.Encoding.CodePages",
       "surface":""
     },
     {
@@ -460,11 +768,23 @@
       "surface":""
     },
     {
+      "name":"System.Threading.AccessControl",
+      "surface":""
+    },
+    {
+      "name":"System.Threading.Channels",
+      "surface":""
+    },
+    {
       "name":"System.Threading.Overlapped",
       "surface":""
     },
     {
       "name":"System.Threading.Tasks",
+      "surface":""
+    },
+    {
+      "name":"System.Threading.Tasks.Dataflow",
       "surface":""
     },
     {
@@ -492,11 +812,19 @@
       "surface":""
     },
     {
+      "name":"System.Transactions.Local",
+      "surface":""
+    },
+    {
       "name":"System.ValueTuple",
       "surface":""
     },
     {
       "name":"System.Web",
+      "surface":""
+    },
+    {
+      "name":"System.Web.HttpUtility",
       "surface":""
     },
     {
@@ -556,14 +884,6 @@
       "surface":""
     },
     {
-      "name":"Unity.Android.Gradle",
-      "surface":""
-    },
-    {
-      "name":"Unity.Android.Types",
-      "surface":""
-    },
-    {
       "name":"Unity.Collections.LowLevel.ILSupport",
       "surface":""
     },
@@ -572,311 +892,11 @@
       "surface":""
     },
     {
-      "name":"UnityEditor",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AIModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AccessibilityModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AdaptivePerformanceModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.Android.Extensions",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AnimationWindowModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AssetComplianceModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.BuildAnalysisModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.BuildProfileModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.BurstModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ClothModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ContentLoadModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.CoreBusinessMetricsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.CoreModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.DeviceSimulatorModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.DiagnosticsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.EditorToolbarModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.EmbreeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GIModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GenericRemoteModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GraphToolkitModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GraphViewModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GraphicsStateCollectionSerializerModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.Graphs",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GridAndSnapModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GridModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.HierarchyModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.LightingModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.LinuxStandalone.Extensions",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.MathematicsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.MediaModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.MultiplayerModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.Physics2DModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PhysicsCore2DModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PhysicsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PlayModeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PresetsUIModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ProjectAuditorModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PropertiesModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.QuickInstallModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.QuickSearchModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SafeModeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SceneTemplateModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SceneViewModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ShaderBuildSettingsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ShaderCompilationModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ShaderFoundryModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ShaderPreprocessorModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SketchUpModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SpriteMaskModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SpriteShapeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SubstanceModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SyntaxTreeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TerrainModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TextCoreFontEngineModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TextCoreTextEngineModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TextRenderingModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TilemapModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TimelineFoundationModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TreeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.U2DModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UI",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIAutomationModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIBuilderModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIElementsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIElementsSamplesModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIToolkitAuthoringModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UmbraModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UnityConnectModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.VFXModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.VectorGraphicsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.VideoModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.WindowsStandalone.Extensions",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.XRModule",
-      "surface":""
-    },
-    {
       "name":"UnityEngine",
       "surface":""
     },
     {
       "name":"UnityEngine.AIModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEngine.ARModule",
       "surface":""
     },
     {
@@ -889,6 +909,10 @@
     },
     {
       "name":"UnityEngine.AndroidJNIModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.AnimationCoreModule",
       "surface":""
     },
     {
@@ -912,11 +936,7 @@
       "surface":""
     },
     {
-      "name":"UnityEngine.ClusterInputModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEngine.ClusterRendererModule",
+      "name":"UnityEngine.CommandStateObserverModule",
       "surface":""
     },
     {
@@ -937,6 +957,14 @@
     },
     {
       "name":"UnityEngine.DirectorModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.EntitiesModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.EntitiesPropertiesModule",
       "surface":""
     },
     {
@@ -1000,6 +1028,10 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.LocalizationRuntimeModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.ManagedKernelModule",
       "surface":""
     },
@@ -1060,7 +1092,15 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.ScriptingReflectionModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.ShaderVariantAnalyticsModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.SmartStringsModule",
       "surface":""
     },
     {
@@ -1073,10 +1113,6 @@
     },
     {
       "name":"UnityEngine.StreamingModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEngine.SubstanceModule",
       "surface":""
     },
     {
@@ -1120,11 +1156,23 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.TypeRegistryModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.U2DRuntimeModule",
       "surface":""
     },
     {
       "name":"UnityEngine.UI",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.UICommonModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.UIElementsControlsModule",
       "surface":""
     },
     {
@@ -1160,6 +1208,10 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.UnityDataModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.UnityWebRequestAssetBundleModule",
       "surface":""
     },
@@ -1180,6 +1232,10 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.UpbUnityAllocModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.VFXModule",
       "surface":""
     },
@@ -1196,10 +1252,6 @@
       "surface":""
     },
     {
-      "name":"UnityEngine.VirtualTexturingModule",
-      "surface":""
-    },
-    {
       "name":"UnityEngine.WindModule",
       "surface":""
     },
@@ -1208,23 +1260,15 @@
       "surface":""
     },
     {
-      "name":"UnityPipeline.Microsoft.CodeAnalysis",
+      "name":"WindowsBase",
       "surface":""
     },
     {
-      "name":"UnityPipeline.Microsoft.CodeAnalysis.CSharp",
+      "name":"Wolverine",
       "surface":""
     },
     {
-      "name":"UnityPipeline.System.Collections.Immutable",
-      "surface":""
-    },
-    {
-      "name":"UnityPipeline.System.Reflection.Metadata",
-      "surface":""
-    },
-    {
-      "name":"UnityPipeline.System.Runtime.CompilerServices.Unsafe",
+      "name":"Wolverine.RuntimeCompilation",
       "surface":""
     },
     {
@@ -1242,29 +1286,27 @@
   ],
   "unplaced":[
     {
-      "name":"UnitySourceGeneratedAssemblyMonoScriptTypes_v1",
-      "surface":"b7e00728e6c7b14a827ec3b4a73df99f281164f947e32534779e504ba63db609"
+      "name":"Basic__SFR",
+      "surface":"8d5d1e49c649ea38373f30f597df31db16e36084f29af038a87c7f8afdf76444"
     },
     {
-      "name":"UnitySourceGeneratedAssemblyMonoScriptTypes_v1+MonoScriptData",
-      "surface":"10f385fbdc26c5eb0ebd2ec289841f044d35506ca0a7bb2960a89b317fa233ed"
+      "name":"__UnityModuleInitialization",
+      "surface":"3601815120aa6291ffd5c9c4466a7ef66a43862f3a57d6526907492f81ba77db"
     }
-  ],
-  "notCompiled":[
-    "Tests/BasicSampleTests.cs"
   ],
   "files":[
     {
       "path":"BasicShell.cs",
       "hash":"ee9815b57fb339aa069ef1a1ed8f00f73cfef396139b9a7a1bf7f0bffe3892e5",
-      "modified":639316832574850066,
+      "modified":639329469756896530,
       "types":[
-        {"name":"Basic.BasicShell, Basic","location":{"namespace":"Basic","line":11,"column":25},"content":{"kind":"Class","access":"Public","isSealed":true,"allInterfaces":[{"text":"Umpire.Kernels.IAppEntry`1<Umpire.Vsa.Composition.VsaKernel>","types":["Umpire.Kernels.IAppEntry`1, Umpire","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}],"bases":["Basic.BasicShell, Basic","Umpire.Unity.VsaShell, Umpire.Unity","Umpire.Unity.Shell`1, Umpire.Unity","Umpire.Unity.Shell, Umpire.Unity","UnityEngine.MonoBehaviour, UnityEngine.CoreModule","UnityEngine.Behaviour, UnityEngine.CoreModule","UnityEngine.Component, UnityEngine.CoreModule","UnityEngine.Object, UnityEngine.CoreModule","System.Object, netstandard","Umpire.Kernels.IAppEntry`1, Umpire"],"baseArguments":["Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"],"members":[{"name":"Reply","kind":"Property","access":"Public","line":13,"type":{"text":"System.String","types":["System.String, netstandard"]},"get":"Public","set":"Private"},{"name":"OnStart","kind":"Method","access":"Protected","isOverride":true,"line":15,"type":{"text":"System.Void","types":["System.Void, netstandard"]}},{"name":"OnStop","kind":"Method","access":"Protected","isOverride":true,"line":17,"type":{"text":"System.Void","types":["System.Void, netstandard"]}},{"name":"SendPing","kind":"Method","access":"Private","line":20,"type":{"text":"System.Collections.IEnumerator","types":["System.Collections.IEnumerator, netstandard"]}}],"mutableMembers":["Reply"],"base":{"text":"Umpire.Unity.VsaShell","types":["Umpire.Unity.VsaShell, Umpire.Unity"]}},"references":[{"target":"Umpire.Unity.VsaShell, Umpire.Unity","kind":"Base","line":11,"column":38},{"target":"UnityEngine.MonoBehaviour, UnityEngine.CoreModule","kind":"Call","line":15,"column":46,"member":"OnStart","targetMember":"StartCoroutine(System.Collections.IEnumerator)"},{"target":"UnityEngine.Debug, UnityEngine.CoreModule","kind":"Type","line":17,"column":45,"member":"OnStop"},{"target":"UnityEngine.Debug, UnityEngine.CoreModule","kind":"Call","line":17,"column":51,"member":"OnStop","targetMember":"Log(object)"},{"target":"System.Collections.IEnumerator, netstandard","kind":"Signature","line":20,"column":9,"member":"SendPing"},{"target":"System.Threading.Tasks.Task`1, netstandard","kind":"Inferred","line":22,"column":13,"member":"SendPing"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Inferred","line":22,"column":13,"member":"SendPing"},{"target":"Sample.PongResponse, Sample","kind":"Inferred","line":22,"column":13,"member":"SendPing"},{"target":"Umpire.Unity.Shell, Umpire.Unity","kind":"Member","line":22,"column":24,"member":"SendPing","targetMember":"Host"},{"target":"Umpire.Vsa.Composition.LocalRequests, Umpire.Vsa","kind":"Call","line":22,"column":29,"member":"SendPing","targetMember":"SendAsync(Umpire.Vsa.Contracts.Requests.IRequest<TResponse>,System.Threading.CancellationToken)"},{"target":"Sample.PongResponse, Sample","kind":"TypeArgument","line":22,"column":29,"member":"SendPing"},{"target":"Sample.PingRequest, Sample","kind":"Create","line":22,"column":39,"member":"SendPing","targetMember":".ctor(string)"},{"target":"UnityEngine.WaitUntil, UnityEngine.CoreModule","kind":"Create","line":23,"column":26,"member":"SendPing","targetMember":".ctor(System.Func<bool>)"},{"target":"System.Threading.Tasks.Task, netstandard","kind":"Member","line":23,"column":51,"member":"SendPing","targetMember":"IsCompleted"},{"target":"System.Threading.Tasks.Task, netstandard","kind":"Member","line":24,"column":26,"member":"SendPing","targetMember":"IsFaulted"},{"target":"System.Threading.Tasks.Task, netstandard","kind":"Member","line":24,"column":43,"member":"SendPing","targetMember":"Exception"},{"target":"System.Exception, netstandard","kind":"Member","line":24,"column":53,"member":"SendPing","targetMember":"InnerException"},{"target":"System.Exception, netstandard","kind":"Member","line":24,"column":68,"member":"SendPing","targetMember":"Message"},{"target":"System.Threading.Tasks.Task`1, netstandard","kind":"Member","line":25,"column":24,"member":"SendPing","targetMember":"Result"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"TypeArgument","line":25,"column":24,"member":"SendPing"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Member","line":25,"column":31,"member":"SendPing","targetMember":"IsSuccess"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Member","line":25,"column":55,"member":"SendPing","targetMember":"Value"},{"target":"Sample.PongResponse, Sample","kind":"Member","line":25,"column":61,"member":"SendPing","targetMember":"Text"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Member","line":26,"column":31,"member":"SendPing","targetMember":"Error"},{"target":"Umpire.Messages.Contracts.Error, Umpire","kind":"Member","line":26,"column":37,"member":"SendPing","targetMember":"Message"},{"target":"UnityEngine.Debug, UnityEngine.CoreModule","kind":"Type","line":27,"column":13,"member":"SendPing"},{"target":"UnityEngine.Debug, UnityEngine.CoreModule","kind":"Call","line":27,"column":19,"member":"SendPing","targetMember":"Log(object)"}]}
+        {"name":"Basic.BasicShell, Basic","location":{"namespace":"Basic","line":11,"column":25},"content":{"kind":"Class","access":"Public","isSealed":true,"allInterfaces":[{"text":"Umpire.Kernels.IAppEntry`1<Umpire.Vsa.Composition.VsaKernel>","types":["Umpire.Kernels.IAppEntry`1, Umpire","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}],"bases":["Basic.BasicShell, Basic","Umpire.Unity.VsaShell, Umpire.Unity","Umpire.Unity.Shell`1, Umpire.Unity","Umpire.Unity.Shell, Umpire.Unity","UnityEngine.MonoBehaviour, UnityEngine.CoreModule","UnityEngine.Behaviour, UnityEngine.CoreModule","UnityEngine.Component, UnityEngine.CoreModule","UnityEngine.Object, UnityEngine.CoreModule","System.Object, System.Runtime","Umpire.Kernels.IAppEntry`1, Umpire"],"baseArguments":["Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"],"members":[{"name":"Reply","kind":"Property","access":"Public","line":13,"type":{"text":"System.String","types":["System.String, System.Runtime"]},"get":"Public","set":"Private"},{"name":"OnStart","kind":"Method","access":"Protected","isOverride":true,"line":15,"type":{"text":"System.Void","types":["System.Void, System.Runtime"]}},{"name":"OnStop","kind":"Method","access":"Protected","isOverride":true,"line":17,"type":{"text":"System.Void","types":["System.Void, System.Runtime"]}},{"name":"SendPing","kind":"Method","access":"Private","line":20,"type":{"text":"System.Collections.IEnumerator","types":["System.Collections.IEnumerator, System.Runtime"]}}],"mutableMembers":["Reply"],"base":{"text":"Umpire.Unity.VsaShell","types":["Umpire.Unity.VsaShell, Umpire.Unity"]}},"references":[{"target":"Umpire.Unity.VsaShell, Umpire.Unity","kind":"Base","line":11,"column":38},{"target":"UnityEngine.MonoBehaviour, UnityEngine.CoreModule","kind":"Call","line":15,"column":46,"member":"OnStart","targetMember":"StartCoroutine(System.Collections.IEnumerator)"},{"target":"UnityEngine.Debug, UnityEngine.CoreModule","kind":"Type","line":17,"column":45,"member":"OnStop"},{"target":"UnityEngine.Debug, UnityEngine.CoreModule","kind":"Call","line":17,"column":51,"member":"OnStop","targetMember":"Log(object)"},{"target":"System.Collections.IEnumerator, System.Runtime","kind":"Signature","line":20,"column":9,"member":"SendPing"},{"target":"System.Threading.Tasks.Task`1, System.Runtime","kind":"Inferred","line":22,"column":13,"member":"SendPing"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Inferred","line":22,"column":13,"member":"SendPing"},{"target":"Sample.PongResponse, Sample","kind":"Inferred","line":22,"column":13,"member":"SendPing"},{"target":"Umpire.Unity.Shell, Umpire.Unity","kind":"Member","line":22,"column":24,"member":"SendPing","targetMember":"Host"},{"target":"Umpire.Vsa.Composition.LocalRequests, Umpire.Vsa","kind":"Call","line":22,"column":29,"member":"SendPing","targetMember":"SendAsync(Umpire.Vsa.Contracts.Requests.IRequest<TResponse>,System.Threading.CancellationToken)"},{"target":"Sample.PongResponse, Sample","kind":"TypeArgument","line":22,"column":29,"member":"SendPing"},{"target":"Sample.PingRequest, Sample","kind":"Create","line":22,"column":39,"member":"SendPing","targetMember":".ctor(string)"},{"target":"UnityEngine.WaitUntil, UnityEngine.CoreModule","kind":"Create","line":23,"column":26,"member":"SendPing","targetMember":".ctor(System.Func<bool>)"},{"target":"System.Threading.Tasks.Task, System.Runtime","kind":"Member","line":23,"column":51,"member":"SendPing","targetMember":"IsCompleted"},{"target":"System.Threading.Tasks.Task, System.Runtime","kind":"Member","line":24,"column":26,"member":"SendPing","targetMember":"IsFaulted"},{"target":"System.Threading.Tasks.Task, System.Runtime","kind":"Member","line":24,"column":43,"member":"SendPing","targetMember":"Exception"},{"target":"System.Exception, System.Runtime","kind":"Member","line":24,"column":53,"member":"SendPing","targetMember":"InnerException"},{"target":"System.Exception, System.Runtime","kind":"Member","line":24,"column":68,"member":"SendPing","targetMember":"Message"},{"target":"System.Threading.Tasks.Task`1, System.Runtime","kind":"Member","line":25,"column":24,"member":"SendPing","targetMember":"Result"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"TypeArgument","line":25,"column":24,"member":"SendPing"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Member","line":25,"column":31,"member":"SendPing","targetMember":"IsSuccess"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Member","line":25,"column":55,"member":"SendPing","targetMember":"Value"},{"target":"Sample.PongResponse, Sample","kind":"Member","line":25,"column":61,"member":"SendPing","targetMember":"Text"},{"target":"Umpire.Messages.Contracts.Result`1, Umpire","kind":"Member","line":26,"column":31,"member":"SendPing","targetMember":"Error"},{"target":"Umpire.Messages.Contracts.Error, Umpire","kind":"Member","line":26,"column":37,"member":"SendPing","targetMember":"Message"},{"target":"UnityEngine.Debug, UnityEngine.CoreModule","kind":"Type","line":27,"column":13,"member":"SendPing"},{"target":"UnityEngine.Debug, UnityEngine.CoreModule","kind":"Call","line":27,"column":19,"member":"SendPing","targetMember":"Log(object)"}]}
       ]
     }
   ],
-  "root":"C:\\Dev\\vsa-unity.wt\\orch-a4728062\\Assets\\Samples\\Basic",
+  "root":"C:\\Dev\\vsa-unity.wt\\unity7\\Assets\\Samples\\Basic",
   "block":".",
+  "architecture":"Umpire.Vsa.Definition.VsaArchitecture",
   "externals":[
     {
       "name":"Umpire.Kernels.IAppEntry`1, Umpire",

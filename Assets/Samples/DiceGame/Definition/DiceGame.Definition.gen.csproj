@@ -1,0 +1,51 @@
+<!-- Auto generated from 'C:/Dev/vsa-unity.wt/unity7/Assets/Samples/DiceGame/Definition/DiceGame.Definition.asmdef' -->
+<Project Sdk="Unity.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>false</EnableUnityEngineReferences>
+    <AssemblyName>DiceGame.Definition</AssemblyName>
+    <RootNamespace>DiceGame</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <UnityPlatformInclude>Editor</UnityPlatformInclude>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="**/*.uxml" />
+    <None Include="**/*.uss" />
+    <None Include="**/*.shader" />
+    <None Include="**/*.compute" />
+    <None Include="**/*.cginc" />
+    <None Include="**/*.hlsl" />
+    <None Include="**/*.glslinc" />
+    <None Include="**/*.template" />
+    <None Include="**/*.raytrace" />
+    <None Include="**/*.urtshader" />
+    <None Include="**/*.asmdef" />
+    <None Include="**/*.txt" />
+    <None Include="**/*.xml" />
+    <None Include="**/*.fnt" />
+    <None Include="**/*.cd" />
+    <None Include="**/*.asmref" />
+    <None Include="**/*.rsp" />
+    <None Include="**/*.java" />
+    <None Include="**/*.cpp" />
+    <None Include="**/*.c" />
+    <None Include="**/*.mm" />
+    <None Include="**/*.m" />
+    <None Include="**/*.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <UpmProjectReference Include="Umpire.Unity.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Umpire.dll" />
+    <Reference Include="Umpire.Vsa.dll" />
+    <Reference Include="Umpire.Definition.dll" />
+    <Reference Include="Umpire.Vsa.Definition.dll" />
+  </ItemGroup>
+</Project>

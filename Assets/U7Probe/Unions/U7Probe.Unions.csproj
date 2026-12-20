@@ -1,0 +1,7 @@
+<Project Sdk="Unity.Sdk">
+  <PropertyGroup>
+    <AssemblyName>U7Probe.Unions</AssemblyName>
+    <UnityPlatformInclude>Editor</UnityPlatformInclude>
+    <LangVersion>preview</LangVersion>
+  </PropertyGroup>
+</Project>

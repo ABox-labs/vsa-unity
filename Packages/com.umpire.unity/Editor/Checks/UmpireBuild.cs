@@ -48,7 +48,8 @@ namespace Umpire.Unity.Editor.Checks {
             if (blocks.Count == 0 || !File.Exists(engine)) {
                 return;
             }
-            var dotnet = Path.Combine(EditorApplication.applicationContentsPath, "NetCoreRuntime",
+            var runtimeFolder = Directory.Exists(Path.Combine(EditorApplication.applicationContentsPath, "DotNetSdk")) ? "DotNetSdk" : "NetCoreRuntime";
+            var dotnet = Path.Combine(EditorApplication.applicationContentsPath, runtimeFolder,
                 Application.platform == RuntimePlatform.WindowsEditor ? "dotnet.exe" : "dotnet");
             var bin = Path.Combine(project, "Library", "ScriptAssemblies");
             var changed = false;

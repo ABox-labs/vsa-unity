@@ -9,6 +9,6 @@
     "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
   ],
   "autoReferenced": false,
-  "noEngineReferences": true,
+  "noEngineReferences": false,
   "defineConstraints": ["UNITY_INCLUDE_TESTS"]
 }

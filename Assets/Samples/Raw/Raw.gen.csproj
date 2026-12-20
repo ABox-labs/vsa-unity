@@ -1,0 +1,50 @@
+<!-- Auto generated from 'C:/Dev/vsa-unity.wt/unity7/Assets/Samples/Raw/Raw.asmdef' -->
+<Project Sdk="Unity.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>true</EnableUnityEngineReferences>
+    <AssemblyName>Raw</AssemblyName>
+    <RootNamespace>Raw</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="Tests/**;**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="**/*.uxml" Exclude="Tests/**" />
+    <None Include="**/*.uss" Exclude="Tests/**" />
+    <None Include="**/*.shader" Exclude="Tests/**" />
+    <None Include="**/*.compute" Exclude="Tests/**" />
+    <None Include="**/*.cginc" Exclude="Tests/**" />
+    <None Include="**/*.hlsl" Exclude="Tests/**" />
+    <None Include="**/*.glslinc" Exclude="Tests/**" />
+    <None Include="**/*.template" Exclude="Tests/**" />
+    <None Include="**/*.raytrace" Exclude="Tests/**" />
+    <None Include="**/*.urtshader" Exclude="Tests/**" />
+    <None Include="**/*.asmdef" Exclude="Tests/**" />
+    <None Include="**/*.txt" Exclude="Tests/**" />
+    <None Include="**/*.xml" Exclude="Tests/**" />
+    <None Include="**/*.fnt" Exclude="Tests/**" />
+    <None Include="**/*.cd" Exclude="Tests/**" />
+    <None Include="**/*.asmref" Exclude="Tests/**" />
+    <None Include="**/*.rsp" Exclude="Tests/**" />
+    <None Include="**/*.java" Exclude="Tests/**" />
+    <None Include="**/*.cpp" Exclude="Tests/**" />
+    <None Include="**/*.c" Exclude="Tests/**" />
+    <None Include="**/*.mm" Exclude="Tests/**" />
+    <None Include="**/*.m" Exclude="Tests/**" />
+    <None Include="**/*.h" Exclude="Tests/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SampleModule/Sample.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <UpmProjectReference Include="UnityEngine.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.UI.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Umpire.dll" />
+    <Reference Include="Umpire.Vsa.dll" />
+  </ItemGroup>
+</Project>

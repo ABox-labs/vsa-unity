@@ -1,0 +1,1 @@
+namespace U7Probe.LockType { public static class Probe { static readonly System.Threading.Lock L = new(); public static string Run() { lock (L) { return "System.Threading.Lock ok, type=" + L.GetType().AssemblyQualifiedName; } } } }

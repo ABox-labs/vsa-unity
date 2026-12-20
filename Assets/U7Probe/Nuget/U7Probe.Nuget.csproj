@@ -1,0 +1,18 @@
+<Project Sdk="Unity.Sdk">
+  <PropertyGroup>
+    <AssemblyName>U7Probe.Nuget</AssemblyName>
+    <UnityPlatformInclude>Editor</UnityPlatformInclude>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Humanizer.Core" Version="2.14.1" />
+  </ItemGroup>
+  <!-- Unity copies only the produced assembly to Library/ScriptAssemblies; copy the NuGet DLLs too. -->
+  <Target Name="U7CopyNugetDlls" AfterTargets="Build">
+    <ItemGroup>
+      <_U7NugetDll Include="@(RuntimeCopyLocalItems);@(ReferenceCopyLocalPaths)" Condition="'%(Extension)' == '.dll'" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_U7NugetDll)" DestinationFolder="$(MSBuildThisFileDirectory)..\..\..\Library\ScriptAssemblies" SkipUnchangedFiles="true" />
+    <WriteLinesToFile File="$(MSBuildThisFileDirectory)..\..\..\Logs\u7-nuget-copy.txt" Lines="@(_U7NugetDll)" Overwrite="true" />
+  </Target>
+</Project>

@@ -1,6 +1,6 @@
 {
   "format":4,
-  "madeAt":"2026-12-01T22:29:11.6601001Z",
+  "madeAt":"2026-12-15T17:27:11.0620590Z",
   "project":"DiceGame.Host",
   "references":[
     {
@@ -12,7 +12,7 @@
       "surface":""
     },
     {
-      "name":"Microsoft.Bcl.AsyncInterfaces",
+      "name":"Microsoft.CSharp",
       "surface":""
     },
     {
@@ -24,7 +24,19 @@
       "surface":""
     },
     {
+      "name":"Microsoft.VisualBasic",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.VisualBasic.Core",
+      "surface":""
+    },
+    {
       "name":"Microsoft.Win32.Primitives",
+      "surface":""
+    },
+    {
+      "name":"Microsoft.Win32.Registry",
       "surface":""
     },
     {
@@ -64,7 +76,11 @@
       "surface":""
     },
     {
-      "name":"System.ComponentModel.Composition",
+      "name":"System.ComponentModel.Annotations",
+      "surface":""
+    },
+    {
+      "name":"System.ComponentModel.DataAnnotations",
       "surface":""
     },
     {
@@ -77,6 +93,14 @@
     },
     {
       "name":"System.ComponentModel.TypeConverter",
+      "surface":""
+    },
+    {
+      "name":"System.Configuration",
+      "surface":""
+    },
+    {
+      "name":"System.Configuration.ConfigurationManager",
       "surface":""
     },
     {
@@ -96,6 +120,10 @@
       "surface":""
     },
     {
+      "name":"System.Data.DataSetExtensions",
+      "surface":""
+    },
+    {
       "name":"System.Diagnostics.Contracts",
       "surface":""
     },
@@ -105,6 +133,10 @@
     },
     {
       "name":"System.Diagnostics.DiagnosticSource",
+      "surface":""
+    },
+    {
+      "name":"System.Diagnostics.EventLog",
       "surface":""
     },
     {
@@ -148,6 +180,14 @@
       "surface":""
     },
     {
+      "name":"System.Formats.Asn1",
+      "surface":""
+    },
+    {
+      "name":"System.Formats.Tar",
+      "surface":""
+    },
+    {
       "name":"System.Globalization",
       "surface":""
     },
@@ -168,6 +208,10 @@
       "surface":""
     },
     {
+      "name":"System.IO.Compression.Brotli",
+      "surface":""
+    },
+    {
       "name":"System.IO.Compression.FileSystem",
       "surface":""
     },
@@ -177,6 +221,10 @@
     },
     {
       "name":"System.IO.FileSystem",
+      "surface":""
+    },
+    {
+      "name":"System.IO.FileSystem.AccessControl",
       "surface":""
     },
     {
@@ -204,7 +252,15 @@
       "surface":""
     },
     {
+      "name":"System.IO.Pipelines",
+      "surface":""
+    },
+    {
       "name":"System.IO.Pipes",
+      "surface":""
+    },
+    {
+      "name":"System.IO.Pipes.AccessControl",
       "surface":""
     },
     {
@@ -213,6 +269,10 @@
     },
     {
       "name":"System.Linq",
+      "surface":""
+    },
+    {
+      "name":"System.Linq.AsyncEnumerable",
       "surface":""
     },
     {
@@ -240,6 +300,18 @@
       "surface":""
     },
     {
+      "name":"System.Net.Http.Json",
+      "surface":""
+    },
+    {
+      "name":"System.Net.HttpListener",
+      "surface":""
+    },
+    {
+      "name":"System.Net.Mail",
+      "surface":""
+    },
+    {
       "name":"System.Net.NameResolution",
       "surface":""
     },
@@ -256,6 +328,10 @@
       "surface":""
     },
     {
+      "name":"System.Net.Quic",
+      "surface":""
+    },
+    {
       "name":"System.Net.Requests",
       "surface":""
     },
@@ -264,11 +340,27 @@
       "surface":""
     },
     {
+      "name":"System.Net.ServerSentEvents",
+      "surface":""
+    },
+    {
+      "name":"System.Net.ServicePoint",
+      "surface":""
+    },
+    {
       "name":"System.Net.Sockets",
       "surface":""
     },
     {
+      "name":"System.Net.WebClient",
+      "surface":""
+    },
+    {
       "name":"System.Net.WebHeaderCollection",
+      "surface":""
+    },
+    {
+      "name":"System.Net.WebProxy",
       "surface":""
     },
     {
@@ -324,6 +416,10 @@
       "surface":""
     },
     {
+      "name":"System.Reflection.TypeExtensions",
+      "surface":""
+    },
+    {
       "name":"System.Resources.Reader",
       "surface":""
     },
@@ -360,11 +456,19 @@
       "surface":""
     },
     {
+      "name":"System.Runtime.InteropServices.JavaScript",
+      "surface":""
+    },
+    {
       "name":"System.Runtime.InteropServices.RuntimeInformation",
       "surface":""
     },
     {
-      "name":"System.Runtime.InteropServices.WindowsRuntime",
+      "name":"System.Runtime.Intrinsics",
+      "surface":""
+    },
+    {
+      "name":"System.Runtime.Loader",
       "surface":""
     },
     {
@@ -392,11 +496,27 @@
       "surface":""
     },
     {
+      "name":"System.Security",
+      "surface":""
+    },
+    {
+      "name":"System.Security.AccessControl",
+      "surface":""
+    },
+    {
       "name":"System.Security.Claims",
       "surface":""
     },
     {
+      "name":"System.Security.Cryptography",
+      "surface":""
+    },
+    {
       "name":"System.Security.Cryptography.Algorithms",
+      "surface":""
+    },
+    {
+      "name":"System.Security.Cryptography.Cng",
       "surface":""
     },
     {
@@ -408,7 +528,15 @@
       "surface":""
     },
     {
+      "name":"System.Security.Cryptography.OpenSsl",
+      "surface":""
+    },
+    {
       "name":"System.Security.Cryptography.Primitives",
+      "surface":""
+    },
+    {
+      "name":"System.Security.Cryptography.ProtectedData",
       "surface":""
     },
     {
@@ -420,6 +548,10 @@
       "surface":""
     },
     {
+      "name":"System.Security.Principal.Windows",
+      "surface":""
+    },
+    {
       "name":"System.Security.SecureString",
       "surface":""
     },
@@ -428,7 +560,15 @@
       "surface":""
     },
     {
+      "name":"System.ServiceProcess",
+      "surface":""
+    },
+    {
       "name":"System.Text.Encoding",
+      "surface":""
+    },
+    {
+      "name":"System.Text.Encoding.CodePages",
       "surface":""
     },
     {
@@ -452,11 +592,23 @@
       "surface":""
     },
     {
+      "name":"System.Threading.AccessControl",
+      "surface":""
+    },
+    {
+      "name":"System.Threading.Channels",
+      "surface":""
+    },
+    {
       "name":"System.Threading.Overlapped",
       "surface":""
     },
     {
       "name":"System.Threading.Tasks",
+      "surface":""
+    },
+    {
+      "name":"System.Threading.Tasks.Dataflow",
       "surface":""
     },
     {
@@ -484,11 +636,19 @@
       "surface":""
     },
     {
+      "name":"System.Transactions.Local",
+      "surface":""
+    },
+    {
       "name":"System.ValueTuple",
       "surface":""
     },
     {
       "name":"System.Web",
+      "surface":""
+    },
+    {
+      "name":"System.Web.HttpUtility",
       "surface":""
     },
     {
@@ -544,311 +704,7 @@
       "surface":""
     },
     {
-      "name":"Unity.Android.Gradle",
-      "surface":""
-    },
-    {
-      "name":"Unity.Android.Types",
-      "surface":""
-    },
-    {
       "name":"Unity.Scripting",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AIModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AccessibilityModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AdaptivePerformanceModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.Android.Extensions",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AnimationWindowModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.AssetComplianceModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.BuildAnalysisModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.BuildProfileModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.BurstModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ClothModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ContentLoadModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.CoreBusinessMetricsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.CoreModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.DeviceSimulatorModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.DiagnosticsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.EditorToolbarModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.EmbreeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GIModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GenericRemoteModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GraphToolkitModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GraphViewModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GraphicsStateCollectionSerializerModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.Graphs",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GridAndSnapModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.GridModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.HierarchyModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.LightingModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.LinuxStandalone.Extensions",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.MathematicsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.MediaModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.MultiplayerModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.Physics2DModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PhysicsCore2DModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PhysicsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PlayModeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PresetsUIModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ProjectAuditorModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.PropertiesModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.QuickInstallModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.QuickSearchModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SafeModeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SceneTemplateModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SceneViewModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ShaderBuildSettingsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ShaderCompilationModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ShaderFoundryModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.ShaderPreprocessorModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SketchUpModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SpriteMaskModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SpriteShapeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SubstanceModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.SyntaxTreeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TerrainModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TextCoreFontEngineModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TextCoreTextEngineModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TextRenderingModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TilemapModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TimelineFoundationModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.TreeModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.U2DModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UI",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIAutomationModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIBuilderModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIElementsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIElementsSamplesModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UIToolkitAuthoringModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UmbraModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.UnityConnectModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.VFXModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.VectorGraphicsModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.VideoModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.WindowsStandalone.Extensions",
-      "surface":""
-    },
-    {
-      "name":"UnityEditor.XRModule",
       "surface":""
     },
     {
@@ -857,10 +713,6 @@
     },
     {
       "name":"UnityEngine.AIModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEngine.ARModule",
       "surface":""
     },
     {
@@ -873,6 +725,10 @@
     },
     {
       "name":"UnityEngine.AndroidJNIModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.AnimationCoreModule",
       "surface":""
     },
     {
@@ -896,11 +752,7 @@
       "surface":""
     },
     {
-      "name":"UnityEngine.ClusterInputModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEngine.ClusterRendererModule",
+      "name":"UnityEngine.CommandStateObserverModule",
       "surface":""
     },
     {
@@ -921,6 +773,14 @@
     },
     {
       "name":"UnityEngine.DirectorModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.EntitiesModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.EntitiesPropertiesModule",
       "surface":""
     },
     {
@@ -984,6 +844,10 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.LocalizationRuntimeModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.ManagedKernelModule",
       "surface":""
     },
@@ -1044,7 +908,15 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.ScriptingReflectionModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.ShaderVariantAnalyticsModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.SmartStringsModule",
       "surface":""
     },
     {
@@ -1057,10 +929,6 @@
     },
     {
       "name":"UnityEngine.StreamingModule",
-      "surface":""
-    },
-    {
-      "name":"UnityEngine.SubstanceModule",
       "surface":""
     },
     {
@@ -1104,11 +972,23 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.TypeRegistryModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.U2DRuntimeModule",
       "surface":""
     },
     {
       "name":"UnityEngine.UI",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.UICommonModule",
+      "surface":""
+    },
+    {
+      "name":"UnityEngine.UIElementsControlsModule",
       "surface":""
     },
     {
@@ -1144,6 +1024,10 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.UnityDataModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.UnityWebRequestAssetBundleModule",
       "surface":""
     },
@@ -1164,6 +1048,10 @@
       "surface":""
     },
     {
+      "name":"UnityEngine.UpbUnityAllocModule",
+      "surface":""
+    },
+    {
       "name":"UnityEngine.VFXModule",
       "surface":""
     },
@@ -1180,15 +1068,15 @@
       "surface":""
     },
     {
-      "name":"UnityEngine.VirtualTexturingModule",
-      "surface":""
-    },
-    {
       "name":"UnityEngine.WindModule",
       "surface":""
     },
     {
       "name":"UnityEngine.XRModule",
+      "surface":""
+    },
+    {
+      "name":"WindowsBase",
       "surface":""
     },
     {
@@ -1202,25 +1090,25 @@
   ],
   "unplaced":[
     {
-      "name":"UnitySourceGeneratedAssemblyMonoScriptTypes_v1",
-      "surface":"de2664a2ad026bf1f0506e3191c54262a3094c1993819fc0d62ea95ef8011d64"
+      "name":"DiceGame__Host__SFR",
+      "surface":"0a0558427c5a2f4f864be5e62a2126bc4a37449d91c7d8739f51818d2c2edd37"
     },
     {
-      "name":"UnitySourceGeneratedAssemblyMonoScriptTypes_v1+MonoScriptData",
-      "surface":"8c86d2320a70aa70537802816bb4b9eb4353b186db9ee456b6503106c1c5ceba"
+      "name":"__UnityModuleInitialization",
+      "surface":"786cc99e70ea27d25695393f61878323d93f011aac26d7488fd75e86016b4f9f"
     }
   ],
   "files":[
     {
       "path":"DiceShell.cs",
       "hash":"ca473733af464973af9554c22d9c2f6fee363275cc47c111569e5c6687a85351",
-      "modified":639317504062017767,
+      "modified":639329469757571324,
       "types":[
-        {"name":"DiceGame.App.DiceShell, DiceGame.Host","location":{"namespace":"DiceGame.App","line":11,"column":25},"content":{"kind":"Class","access":"Public","isSealed":true,"allInterfaces":[{"text":"Umpire.Kernels.IAppEntry`1<Umpire.Vsa.Composition.VsaKernel>","types":["Umpire.Kernels.IAppEntry`1, Umpire","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}],"bases":["DiceGame.App.DiceShell, DiceGame.Host","Umpire.Unity.VsaShell, Umpire.Unity","Umpire.Unity.Shell`1, Umpire.Unity","Umpire.Unity.Shell, Umpire.Unity","UnityEngine.MonoBehaviour, UnityEngine.CoreModule","UnityEngine.Behaviour, UnityEngine.CoreModule","UnityEngine.Component, UnityEngine.CoreModule","UnityEngine.Object, UnityEngine.CoreModule","System.Object, netstandard","Umpire.Kernels.IAppEntry`1, Umpire"],"baseArguments":["Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"],"members":[{"name":"Compose","kind":"Method","access":"Protected","parameters":[{"name":"app","type":{"text":"Umpire.Kernels.AppBuilder`1<Umpire.Unity.Shell`1+ShellApp<Umpire.Vsa.Composition.VsaKernel>>","types":["Umpire.Kernels.AppBuilder`1, Umpire","Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}}],"isOverride":true,"line":12,"type":{"text":"Umpire.Kernels.AppBuilder`1<Umpire.Unity.Shell`1+ShellApp<Umpire.Vsa.Composition.VsaKernel>>","types":["Umpire.Kernels.AppBuilder`1, Umpire","Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}}],"base":{"text":"Umpire.Unity.VsaShell","types":["Umpire.Unity.VsaShell, Umpire.Unity"]}},"references":[{"target":"Umpire.Unity.VsaShell, Umpire.Unity","kind":"Base","line":11,"column":37},{"target":"Umpire.Kernels.AppBuilder`1, Umpire","kind":"Signature","line":12,"column":28,"member":"Compose"},{"target":"Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","kind":"TypeArgument","line":12,"column":39,"member":"Compose"},{"target":"Umpire.Kernels.AppBuilder`1, Umpire","kind":"Call","line":13,"column":17,"member":"Compose","targetMember":"WithModules(Umpire.Kernels.IModuleProvider)"},{"target":"Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa","kind":"TypeArgument","line":13,"column":17,"member":"Compose"},{"target":"Umpire.Kernels.FixedModules, Umpire","kind":"Create","line":13,"column":29,"member":"Compose","targetMember":".ctor(Umpire.Kernels.Module[])"},{"target":"DiceGame.Plugins.Dice.DicePlugin, DiceGame","kind":"Create","line":13,"column":46,"member":"Compose","targetMember":".ctor()"},{"target":"DiceGame.Features.Counter.CounterModule, DiceGame","kind":"Create","line":13,"column":64,"member":"Compose","targetMember":".ctor()"},{"target":"DiceGame.App.Views.DiceViewsModule, DiceGame.Views","kind":"Create","line":13,"column":85,"member":"Compose","targetMember":".ctor()"}]}
+        {"name":"DiceGame.App.DiceShell, DiceGame.Host","location":{"namespace":"DiceGame.App","line":11,"column":25},"content":{"kind":"Class","access":"Public","isSealed":true,"allInterfaces":[{"text":"Umpire.Kernels.IAppEntry`1<Umpire.Vsa.Composition.VsaKernel>","types":["Umpire.Kernels.IAppEntry`1, Umpire","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}],"bases":["DiceGame.App.DiceShell, DiceGame.Host","Umpire.Unity.VsaShell, Umpire.Unity","Umpire.Unity.Shell`1, Umpire.Unity","Umpire.Unity.Shell, Umpire.Unity","UnityEngine.MonoBehaviour, UnityEngine.CoreModule","UnityEngine.Behaviour, UnityEngine.CoreModule","UnityEngine.Component, UnityEngine.CoreModule","UnityEngine.Object, UnityEngine.CoreModule","System.Object, System.Runtime","Umpire.Kernels.IAppEntry`1, Umpire"],"baseArguments":["Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"],"members":[{"name":"Compose","kind":"Method","access":"Protected","parameters":[{"name":"app","type":{"text":"Umpire.Kernels.AppBuilder`1<Umpire.Unity.Shell`1+ShellApp<Umpire.Vsa.Composition.VsaKernel>>","types":["Umpire.Kernels.AppBuilder`1, Umpire","Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}}],"isOverride":true,"line":12,"type":{"text":"Umpire.Kernels.AppBuilder`1<Umpire.Unity.Shell`1+ShellApp<Umpire.Vsa.Composition.VsaKernel>>","types":["Umpire.Kernels.AppBuilder`1, Umpire","Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa"]}}],"base":{"text":"Umpire.Unity.VsaShell","types":["Umpire.Unity.VsaShell, Umpire.Unity"]}},"references":[{"target":"Umpire.Unity.VsaShell, Umpire.Unity","kind":"Base","line":11,"column":37},{"target":"Umpire.Kernels.AppBuilder`1, Umpire","kind":"Signature","line":12,"column":28,"member":"Compose"},{"target":"Umpire.Unity.Shell`1+ShellApp, Umpire.Unity","kind":"TypeArgument","line":12,"column":39,"member":"Compose"},{"target":"Umpire.Kernels.AppBuilder`1, Umpire","kind":"Call","line":13,"column":17,"member":"Compose","targetMember":"WithModules(Umpire.Kernels.IModuleProvider)"},{"target":"Umpire.Vsa.Composition.VsaKernel, Umpire.Vsa","kind":"TypeArgument","line":13,"column":17,"member":"Compose"},{"target":"Umpire.Kernels.FixedModules, Umpire","kind":"Create","line":13,"column":29,"member":"Compose","targetMember":".ctor(Umpire.Kernels.Module[])"},{"target":"DiceGame.Plugins.Dice.DicePlugin, DiceGame","kind":"Create","line":13,"column":46,"member":"Compose","targetMember":".ctor()"},{"target":"DiceGame.Features.Counter.CounterModule, DiceGame","kind":"Create","line":13,"column":64,"member":"Compose","targetMember":".ctor()"},{"target":"DiceGame.App.Views.DiceViewsModule, DiceGame.Views","kind":"Create","line":13,"column":85,"member":"Compose","targetMember":".ctor()"}]}
       ]
     }
   ],
-  "root":"C:\\Dev\\vsa-unity.wt\\orch-a4728062\\Assets\\Samples\\DiceGame\\App\\Host",
+  "root":"C:\\Dev\\vsa-unity.wt\\unity7\\Assets\\Samples\\DiceGame\\App\\Host",
   "block":".",
   "externals":[
     {

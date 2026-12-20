@@ -1,0 +1,109 @@
+<!-- Auto generated from 'C:/Dev/vsa-unity.wt/unity7/Packages/com.umpire.unity/Runtime/Umpire.Unity.asmdef' -->
+<Project Sdk="Unity.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>true</EnableUnityEngineReferences>
+    <AssemblyName>Umpire.Unity</AssemblyName>
+    <RootNamespace>Umpire.Unity</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="Disabled~/**;**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="**/*.uxml" Exclude="Disabled~/**" />
+    <None Include="**/*.uss" Exclude="Disabled~/**" />
+    <None Include="**/*.shader" Exclude="Disabled~/**" />
+    <None Include="**/*.compute" Exclude="Disabled~/**" />
+    <None Include="**/*.cginc" Exclude="Disabled~/**" />
+    <None Include="**/*.hlsl" Exclude="Disabled~/**" />
+    <None Include="**/*.glslinc" Exclude="Disabled~/**" />
+    <None Include="**/*.template" Exclude="Disabled~/**" />
+    <None Include="**/*.raytrace" Exclude="Disabled~/**" />
+    <None Include="**/*.urtshader" Exclude="Disabled~/**" />
+    <None Include="**/*.asmdef" Exclude="Disabled~/**" />
+    <None Include="**/*.txt" Exclude="Disabled~/**" />
+    <None Include="**/*.xml" Exclude="Disabled~/**" />
+    <None Include="**/*.fnt" Exclude="Disabled~/**" />
+    <None Include="**/*.cd" Exclude="Disabled~/**" />
+    <None Include="**/*.asmref" Exclude="Disabled~/**" />
+    <None Include="**/*.rsp" Exclude="Disabled~/**" />
+    <None Include="**/*.java" Exclude="Disabled~/**" />
+    <None Include="**/*.cpp" Exclude="Disabled~/**" />
+    <None Include="**/*.c" Exclude="Disabled~/**" />
+    <None Include="**/*.mm" Exclude="Disabled~/**" />
+    <None Include="**/*.m" Exclude="Disabled~/**" />
+    <None Include="**/*.h" Exclude="Disabled~/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <UpmProjectReference Include="UnityEngine.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.UI.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Extensions.Caching.Memory.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.Json.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.Binder.dll" />
+    <Reference Include="System.Threading.Tasks.Extensions.dll" />
+    <Reference Include="Wolverine.dll" />
+    <Reference Include="Microsoft.Bcl.TimeProvider.dll" />
+    <Reference Include="Unity.Collections.LowLevel.ILSupport.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.Console.dll" />
+    <Reference Include="Spectre.Console.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.Configuration.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.CSharp.Scripting.dll" />
+    <Reference Include="Wolverine.RuntimeCompilation.dll" />
+    <Reference Include="Microsoft.Extensions.Diagnostics.dll" />
+    <Reference Include="Microsoft.Extensions.Hosting.Abstractions.dll" />
+    <Reference Include="JasperFx.RuntimeCompiler.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.CSharp.dll" />
+    <Reference Include="Umpire.dll" />
+    <Reference Include="NewId.dll" />
+    <Reference Include="Polly.Core.dll" />
+    <Reference Include="Microsoft.Extensions.Options.dll" />
+    <Reference Include="UnityPipeline.Microsoft.CodeAnalysis.CSharp.dll" />
+    <Reference Include="nunit.framework.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.Scripting.dll" />
+    <Reference Include="Microsoft.Extensions.Hosting.dll" />
+    <Reference Include="Cronos.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.UserSecrets.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.CommandLine.dll" />
+    <Reference Include="System.Numerics.Vectors.dll" />
+    <Reference Include="System.Linq.Dynamic.Core.dll" />
+    <Reference Include="JasperFx.dll" />
+    <Reference Include="Microsoft.Extensions.FileProviders.Abstractions.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.dll" />
+    <Reference Include="Microsoft.Extensions.Options.ConfigurationExtensions.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.EventSource.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.EventLog.dll" />
+    <Reference Include="Microsoft.Extensions.Caching.Abstractions.dll" />
+    <Reference Include="Microsoft.Extensions.FileSystemGlobbing.dll" />
+    <Reference Include="UnityPipeline.System.Runtime.CompilerServices.Unsafe.dll" />
+    <Reference Include="Microsoft.Extensions.FileProviders.Physical.dll" />
+    <Reference Include="Microsoft.Extensions.DependencyInjection.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.EnvironmentVariables.dll" />
+    <Reference Include="Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll" />
+    <Reference Include="UnityPipeline.System.Collections.Immutable.dll" />
+    <Reference Include="Spectre.Console.Ansi.dll" />
+    <Reference Include="Microsoft.Extensions.Primitives.dll" />
+    <Reference Include="Newtonsoft.Json.dll" />
+    <Reference Include="Mono.Cecil.dll" />
+    <Reference Include="Microsoft.Extensions.ObjectPool.dll" />
+    <Reference Include="Microsoft.Extensions.Logging.Debug.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.dll" />
+    <Reference Include="Umpire.Vsa.dll" />
+    <Reference Include="FastExpressionCompiler.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions.dll" />
+    <Reference Include="Microsoft.Extensions.Diagnostics.Abstractions.dll" />
+    <Reference Include="Umpire.Binding.dll" />
+    <Reference Include="JasperFx.Events.dll" />
+    <Reference Include="Microsoft.Extensions.Configuration.FileExtensions.dll" />
+    <Reference Include="System.Memory.dll" />
+    <Reference Include="UnityPipeline.System.Reflection.Metadata.dll" />
+    <Reference Include="System.Buffers.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.dll" />
+    <Reference Include="UnityPipeline.Microsoft.CodeAnalysis.dll" />
+  </ItemGroup>
+  <!-- This assembly's own analyzer scope file, so its scoped analyzers, ruleset, globalconfig and additional files apply here. Projects that reference this one receive the same file automatically. -->
+  <Import Project="$(MSBuildProjectDirectory)/Umpire.Unity.Analyzers.gen.props" Condition="Exists('$(MSBuildProjectDirectory)/Umpire.Unity.Analyzers.gen.props')" />
+</Project>

@@ -8,9 +8,9 @@
 # Exit code 0: the build succeeded, the player wrote "CHECK done ok" and no FAIL line, and the app stopped.
 param(
     [string]$Unity = "C:\Program Files\Unity\Hub\Editor\6000.6.6f1\Editor\Unity.exe",
-    [ValidateSet("Minimal", "Low")]
+    [ValidateSet("Disabled", "Minimal", "Low", "Medium", "High")]
     [string]$Stripping = "Minimal",
-    [ValidateSet("IL2CPP", "Mono2x")]
+    [ValidateSet("IL2CPP", "Mono2x", "CoreCLR")]
     [string]$Backend = "IL2CPP"
 )
 $ErrorActionPreference = "Stop"
