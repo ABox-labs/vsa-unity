@@ -267,7 +267,7 @@ The package supports managed stripping Minimal only. The package has no `link.xm
 | Player of the player check | Stripping | Result |
 |---|---|---|
 | Mono | Minimal | Pass |
-| IL2CPP | Minimal | One known failure: a scoped resolve throws `SynchronizationLockException` in `Microsoft.Extensions.DependencyInjection` (abox-labs/vsa#458). The other lines pass |
+| IL2CPP | Minimal | One known failure: a scoped resolve throws `SynchronizationLockException` in `Microsoft.Extensions.DependencyInjection` (abox-labs/vsa-legacy#458). The other lines pass |
 
 - `./player-check.ps1 -Backend Mono2x` in the repository is a fast linker check: the Unity linker also runs for Mono.
 

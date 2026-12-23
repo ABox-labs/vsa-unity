@@ -1,6 +1,6 @@
 # Migration to vsa-template 0.2.0-preview.25
 
-Status: **basic pass done**. The basic shell compiles and passes all Unity tests. The IL2CPP player fails one check line, `struct-argument`: a scoped service resolve throws in `Microsoft.Extensions.DependencyInjection` (B6). This is a known failure, tracked in [vsa-template#458](https://github.com/abox-labs/vsa/issues/458). The user decided to examine its root cause in a separate session. The Mono player passes all lines.
+Status: **basic pass done**. The basic shell compiles and passes all Unity tests. The IL2CPP player fails one check line, `struct-argument`: a scoped service resolve throws in `Microsoft.Extensions.DependencyInjection` (B6). This is a known failure, tracked in [vsa-template#458](https://github.com/abox-labs/vsa-legacy/issues/458). The user decided to examine its root cause in a separate session. The Mono player passes all lines.
 
 | Item | Value |
 |---|---|
@@ -67,7 +67,7 @@ Not changed yet: `README.md` and `Packages/com.umpire.unity/README.md` still des
 
 ## Known failure B6: a scoped resolve throws in the IL2CPP player
 
-Tracked in [vsa-template#458](https://github.com/abox-labs/vsa/issues/458). The root cause is for a separate session. Until it is fixed, `il2cpp-check.ps1` exits 1 with one `FAIL` line (`struct-argument`).
+Tracked in [vsa-template#458](https://github.com/abox-labs/vsa-legacy/issues/458). The root cause is for a separate session. Until it is fixed, `il2cpp-check.ps1` exits 1 with one `FAIL` line (`struct-argument`).
 
 Error (player log, `il2cpp-check.ps1`, stripping Minimal):
 
