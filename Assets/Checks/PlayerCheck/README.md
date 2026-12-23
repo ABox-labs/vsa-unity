@@ -25,7 +25,7 @@ The check must run in a built IL2CPP player with stripping, because a consumer s
 | `setting-asset` | The settings asset in `Shell.SettingsAssets` gives the `CheckProbe` settings (`WithUnitySettings`) |
 | `setting-config` | `UmpireConfigSettings` binds a TOML table to the settings class by reflection, under stripping (vsa-template#388) |
 | `request` | A request through `Shell.Host.SendAsync` from a thread pool thread |
-| `struct-argument` | The handlers closed over struct type arguments, through `IBus` of a new scope. Known failure on IL2CPP: abox-labs/vsa#458 |
+| `struct-argument` | The handlers closed over struct type arguments, through `IBus` of a new scope. Known failure on IL2CPP: abox-labs/vsa-legacy#458 |
 | `factory-bind` | `IFactory<T>` binds a plain C# product. The binder calls `Bind` by reflection, so stripping must keep it |
 | `prefab-bind` | `IPrefabFactory<T>` binds the behaviour of a prefab copy |
 | `stopped` | The quit stops the app: the script finds the line `Basic: the app stopped` |

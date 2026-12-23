@@ -69,7 +69,7 @@ Each level adds one layer. If a level fails and the level below passes, the caus
 
 `update-umpire.ps1` downloads `umpire-<version>.zip` from the vsa-template release. It needs no token and no .NET SDK. It checks the SHA-256 value of each file in `manifest.json`.
 
-Until abox-labs/vsa#458 is fixed, the IL2CPP player check exits 1 with one `FAIL` line (`struct-argument`). `./player-check.ps1 -Backend Mono2x` passes all lines. The check runs on a dev machine only. It needs the Windows IL2CPP module of Unity 6000.6.6f1.
+Until abox-labs/vsa-legacy#458 is fixed, the IL2CPP player check exits 1 with one `FAIL` line (`struct-argument`). `./player-check.ps1 -Backend Mono2x` passes all lines. The check runs on a dev machine only. It needs the Windows IL2CPP module of Unity 6000.6.6f1.
 
 ## Release
 

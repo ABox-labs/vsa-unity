@@ -348,7 +348,7 @@ The stripping, list and NativeAOT rows are decided. The other rows are a draft.
 
 ### Close at compose
 
-After the modules run `Configure`, Umpire replaces each open descriptor with closed descriptors. The container never gets an open type. Umpire 0.2.0-preview.12 ships it (abox-labs/vsa#266). The rules and the results are in the open generics guide (see `AGENTS.md`).
+After the modules run `Configure`, Umpire replaces each open descriptor with closed descriptors. The container never gets an open type. Umpire 0.2.0-preview.12 ships it (abox-labs/vsa-legacy#266). The rules and the results are in the open generics guide (see `AGENTS.md`).
 
 | Fact | Source |
 |---|---|
